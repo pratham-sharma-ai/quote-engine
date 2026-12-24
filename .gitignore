@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# generated on postinstall
+/public/sql-wasm.wasm
+
+# shared event state (UI <-> MCP)
+/.data/
+
+# older draft of the note
+/docs/
+/scripts/generate-one-page-pdf.ts

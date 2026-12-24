@@ -1,0 +1,4940 @@
+{
+  "extraction_mode": "cached_real_run",
+  "captured_at": "2026-12-23T18:55:54.882Z",
+  "model_used": "sonnet",
+  "note": "Real outputs of Claude (via Claude Code CLI) captured on the presenter's laptop. Math is recomputed live from these raw extractions.",
+  "extractions": {
+    "VND-BENGAL": {
+      "extraction": {
+        "vendor_name_on_document": "BENGAL CORRUGATORS PVT. LTD.",
+        "document_summary": "Bengal Corrugators (Howrah) Q1 FY27 price schedule for 30 corrugated box SKUs, ex-GST, mixed Rs/box and Rs/100 pcs, gate-delivered, 45 days payment.",
+        "lines": [
+          {
+            "sku_id": "CA-COR-001",
+            "document_label": "Cream Crkr 200g MC (COR-001)",
+            "raw_value": 1742,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 1",
+            "source_excerpt": "1,COR-001,Cream Crkr 200g MC,3,18,1742,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-002",
+            "document_label": "Cream Crkr 400g Fam MC (COR-002)",
+            "raw_value": 2030,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 2",
+            "source_excerpt": "2,COR-002,Cream Crkr 400g Fam MC,3,18,2030,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-003",
+            "document_label": "Herbs Cracker 200g (COR-003)",
+            "raw_value": 1741,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 3",
+            "source_excerpt": "3,COR-003,Herbs Cracker 200g,3,18,1741,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-004",
+            "document_label": "Spiced Cracker 200g (COR-004)",
+            "raw_value": 1696,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 4",
+            "source_excerpt": "4,COR-004,Spiced Cracker 200g,3,18,1696,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-005",
+            "document_label": "Crkr Rs10 pouch MC 5ply (COR-005)",
+            "raw_value": 26.16,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 5",
+            "source_excerpt": "5,COR-005,Crkr Rs10 pouch MC 5ply,5,20,26.16,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-006",
+            "document_label": "Marie 250g (COR-006)",
+            "raw_value": 1848,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 6",
+            "source_excerpt": "6,COR-006,Marie 250g,3,18,1848,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-007",
+            "document_label": "Marie 300g Economy (COR-007)",
+            "raw_value": 1978,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 7",
+            "source_excerpt": "7,COR-007,Marie 300g Economy,3,18,1978,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-008",
+            "document_label": "Sugar-Free Marie 200g (COR-008)",
+            "raw_value": 1785,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 8",
+            "source_excerpt": "8,COR-008,Sugar-Free Marie 200g,3,18,1785,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-009",
+            "document_label": "Digestive 250g (COR-009)",
+            "raw_value": 1926,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 9",
+            "source_excerpt": "9,COR-009,Digestive 250g,3,18,1926,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-010",
+            "document_label": "Milk Bisc Rs5 MC (COR-010)",
+            "raw_value": 24.7,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 10",
+            "source_excerpt": "10,COR-010,Milk Bisc Rs5 MC,5,20,24.7,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-011",
+            "document_label": "Ginger Cookie 250g (COR-011)",
+            "raw_value": 1893,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 11",
+            "source_excerpt": "11,COR-011,Ginger Cookie 250g,3,18,1893,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-012",
+            "document_label": "Ginger Cookie Rs.10 (COR-012)",
+            "raw_value": 25.48,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 12",
+            "source_excerpt": "12,COR-012,Ginger Cookie Rs.10,5,20,25.48,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-013",
+            "document_label": "Sweet & Salty Cracker 180g (COR-013)",
+            "raw_value": 1790,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 13",
+            "source_excerpt": "13,COR-013,Sweet & Salty Cracker 180g,3,18,1790,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-014",
+            "document_label": "Sweet & Salty Family 700g (COR-014)",
+            "raw_value": 28.34,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 14",
+            "source_excerpt": "14,COR-014,Sweet & Salty Family 700g,5,20,28.34,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-015",
+            "document_label": "Saunf Cracker 180g (COR-015)",
+            "raw_value": 1779,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 15",
+            "source_excerpt": "15,COR-015,Saunf Cracker 180g,3,18,1779,Rs/100 pcs,12%,std list price"
+          },
+          {
+            "sku_id": "CA-COR-016",
+            "document_label": "Butter Rusk Hvy MC (COR-016)",
+            "raw_value": 33.57,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 16",
+            "source_excerpt": "16,COR-016,Butter Rusk Hvy MC,5,22,33.57,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-017",
+            "document_label": "Milk Rusk 200g (COR-017)",
+            "raw_value": 33.72,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 17",
+            "source_excerpt": "17,COR-017,Milk Rusk 200g,5,22,33.72,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-018",
+            "document_label": "Premium Rusk 300g (COR-018)",
+            "raw_value": 36.56,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 18",
+            "source_excerpt": "18,COR-018,Premium Rusk 300g,5,22,36.56,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-019",
+            "document_label": "Cake Rusk 150g (COR-019)",
+            "raw_value": 31.14,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 19",
+            "source_excerpt": "19,COR-019,Cake Rusk 150g,5,22,31.14,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-020",
+            "document_label": "Sugar-Free Rusk 200g (COR-020)",
+            "raw_value": 32.84,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 20",
+            "source_excerpt": "20,COR-020,Sugar-Free Rusk 200g,5,22,32.84,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-021",
+            "document_label": "Fruit Cake Slice 40g Die-Cut Display (COR-021)",
+            "raw_value": 13.16,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 21",
+            "source_excerpt": "21,COR-021,Fruit Cake Slice 40g Die-Cut Display,3,20,13.16,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-022",
+            "document_label": "Choco Cake Slice 40g Die-Cut Display (COR-022)",
+            "raw_value": 13.38,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 22",
+            "source_excerpt": "22,COR-022,Choco Cake Slice 40g Die-Cut Display,3,20,13.38,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-023",
+            "document_label": "Milk Cake Slice 40g Die-Cut Display (COR-023)",
+            "raw_value": 13.3,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 23",
+            "source_excerpt": "23,COR-023,Milk Cake Slice 40g Die-Cut Display,3,20,13.3,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-024",
+            "document_label": "Cake Slice Master Shipper (COR-024)",
+            "raw_value": 38.67,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 24",
+            "source_excerpt": "24,COR-024,Cake Slice Master Shipper,5,22,38.67,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-025",
+            "document_label": "Cream Roll 50g (COR-025)",
+            "raw_value": 27.58,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 25",
+            "source_excerpt": "25,COR-025,Cream Roll 50g,5,20,27.58,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-026",
+            "document_label": "Butter Cookies 200g (COR-026)",
+            "raw_value": 26.58,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 26",
+            "source_excerpt": "26,COR-026,Butter Cookies 200g,5,22,26.58,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-027",
+            "document_label": "Choco Wafers 120g (COR-027)",
+            "raw_value": 25.46,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 27",
+            "source_excerpt": "27,COR-027,Choco Wafers 120g,5,20,25.46,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-028",
+            "document_label": "Savoury Bhujia 200g (COR-028)",
+            "raw_value": 28.03,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 28",
+            "source_excerpt": "28,COR-028,Savoury Bhujia 200g,5,20,28.03,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-029",
+            "document_label": "Export 7ply ctn (COR-029)",
+            "raw_value": 53.14,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 28,
+            "extracted_ply": 7,
+            "confidence": 0.96,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 29",
+            "source_excerpt": "29,COR-029,Export 7ply ctn,7,28,53.14,Rs/box,12%,"
+          },
+          {
+            "sku_id": "CA-COR-030",
+            "document_label": "Partition pad set 5ply (COR-030)",
+            "raw_value": 615,
+            "raw_uom": "per_100_pcs",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 5,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Pricing_Schedule row 30",
+            "source_excerpt": "30,COR-030,Partition pad set 5ply,5,18,615,Rs/100 pcs,12%,std list price"
+          }
+        ],
+        "terms": {
+          "freight_basis": "delivered",
+          "freight_note": "Gate delivered Plant 1 & Plant 2 (Howrah), freight inclusive",
+          "plant2_surcharge_inr_per_box": null,
+          "stereo_fee_per_sku_inr": null,
+          "rebate_pct": null,
+          "rebate_threshold_inr": null,
+          "payment_days": 45,
+          "prompt_discount_pct": null,
+          "validity": "Rates valid for Q1 FY27 (Apr–Jun 2027)",
+          "spec_notes": [
+            "Rusk & Cake Slice master cartons on BF-22 virgin liner as per your SOP v3.2",
+            "BF per line stated in Pricing_Schedule BF column (18/20/22/28)"
+          ],
+          "other_notes": [
+            "GST 12% extra as applicable (see Pricing_Schedule col G); all rates ex-GST",
+            "Payment 45 days from GRN",
+            "Some items are quoted per 100 pcs as per our standard price list — kindly check UOM column.",
+            "Ref: Your RFQ RFX-CA-2027-Q1-COR dated 18-Dec-2026; quote dated 21-Dec-2026",
+            "Prepared by: S. Ghosh, Sales Office"
+          ]
+        },
+        "footnotes": [
+          {
+            "text": "Some items are quoted per 100 pcs as per our standard price list — kindly check UOM column.",
+            "location": "Cover_Summary, Note"
+          },
+          {
+            "text": "(all rates ex-GST)",
+            "location": "Pricing_Schedule header"
+          },
+          {
+            "text": "Rusk & Cake Slice master cartons on BF-22 virgin liner as per your SOP v3.2",
+            "location": "Cover_Summary, Board"
+          },
+          {
+            "text": "GST 12% extra as applicable (see Pricing_Schedule col G)",
+            "location": "Cover_Summary, GST"
+          }
+        ]
+      },
+      "quality": {
+        "answers": [
+          {
+            "q_id": "Q1",
+            "answer": "GSTIN active, PAN on file, consent to Sep 2028",
+            "status": "met",
+            "reason": "Vendor says papers are active and consent runs past June 2027.",
+            "source_file": "bengal-questionnaire.xlsx",
+            "source_excerpt": "GSTIN active, PAN on file, WB Pollution Control consent valid till Sep 2028"
+          },
+          {
+            "q_id": "Q2",
+            "answer": "Ink certificate attached, valid to Jul 2028",
+            "status": "met",
+            "reason": "Certificate covers 1 Aug 2026 to 31 Jul 2028, so all of April to June 2027.",
+            "source_file": "bengal-ink-certificate.pdf",
+            "source_excerpt": "Valid from 01 Aug 2026 to 31 Jul 2028."
+          },
+          {
+            "q_id": "Q3",
+            "answer": "Own lab report attached",
+            "status": "met",
+            "reason": "In-house lab report dated 2 Dec 2026 shows BF, ECT and Cobb.",
+            "source_file": "bengal-lab-report.pdf",
+            "source_excerpt": "Bengal Corrugators in-house laboratory · Report date 02 Dec 2026"
+          },
+          {
+            "q_id": "Q4",
+            "answer": "Cobb 32 gsm",
+            "status": "met",
+            "reason": "Report shows Cobb 32, which is within the 35 limit.",
+            "source_file": "bengal-lab-report.pdf",
+            "source_excerpt": "Cobb, 30 min: 32 gsm"
+          },
+          {
+            "q_id": "Q5",
+            "answer": "Flatbed die cutter in house",
+            "status": "met",
+            "reason": "Vendor states it has its own flatbed die cutter.",
+            "source_file": "bengal-questionnaire.xlsx",
+            "source_excerpt": "Flatbed die cutter in house, used for display trays today"
+          },
+          {
+            "q_id": "Q6",
+            "answer": "97% on time, +25% festive",
+            "status": "met",
+            "reason": "97% is above 95% and festive surge of 25% is stated.",
+            "source_file": "bengal-questionnaire.xlsx",
+            "source_excerpt": "97%. Can take +25% in festive months with a third shift."
+          },
+          {
+            "q_id": "Q7",
+            "answer": "8 own trucks, gate delivery in 48 hrs",
+            "status": "met",
+            "reason": "Vendor states its own fleet delivers to both Howrah plants within 48 hours.",
+            "source_file": "bengal-questionnaire.xlsx",
+            "source_excerpt": "8 own trucks. Gate delivery to both Howrah plants inside 48 hours."
+          },
+          {
+            "q_id": "Q8",
+            "answer": "45 days, rates locked quarterly",
+            "status": "met",
+            "reason": "45 days meets the minimum and rates hold for the quarter.",
+            "source_file": "bengal-questionnaire.xlsx",
+            "source_excerpt": "45 days, rates locked for the quarter"
+          }
+        ],
+        "documents": [
+          {
+            "file": "bengal-ink-certificate.pdf",
+            "what_it_is": "Food-contact ink compliance certificate",
+            "valid_until": "2028-07-31",
+            "concern": null
+          },
+          {
+            "file": "bengal-lab-report.pdf",
+            "what_it_is": "In-house board test report",
+            "valid_until": null,
+            "concern": null
+          }
+        ]
+      },
+      "model": "sonnet",
+      "durationMs": 32040,
+      "extracted_at": "2026-12-23T14:22:51.628Z"
+    },
+    "VND-EASTERN": {
+      "extraction": {
+        "vendor_name_on_document": "EASTERN PACKWELL INDUSTRIES",
+        "document_summary": "Three-page emailed quotation (ref RFX-CA-2027-Q1-COR, 21 Dec 2026) from Eastern Packwell Industries with per-box rates for all 30 corrugated SKUs, plus T&Cs and fine print (setup fee, rebate, rusk BF-18 downgrade, Plant 2 surcharge).",
+        "lines": [
+          {
+            "sku_id": "CA-COR-001",
+            "document_label": "CA-COR-001 Cream Cracker 200g",
+            "raw_value": 16.32,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-001 Cream Cracker 200g 3 18 16.32"
+          },
+          {
+            "sku_id": "CA-COR-002",
+            "document_label": "CA-COR-002 Cream Cracker 400g Family",
+            "raw_value": 19.42,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-002 Cream Cracker 400g Family 3 18 19.42"
+          },
+          {
+            "sku_id": "CA-COR-003",
+            "document_label": "CA-COR-003 Herbs Cracker 200g",
+            "raw_value": 16.68,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-003 Herbs Cracker 200g 3 18 16.68"
+          },
+          {
+            "sku_id": "CA-COR-004",
+            "document_label": "CA-COR-004 Spiced Cracker 200g",
+            "raw_value": 16.26,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-004 Spiced Cracker 200g 3 18 16.26"
+          },
+          {
+            "sku_id": "CA-COR-005",
+            "document_label": "CA-COR-005 Cream Cracker Rs.10 Pouch",
+            "raw_value": 25.1,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-005 Cream Cracker Rs.10 Pouch 5 20 25.10"
+          },
+          {
+            "sku_id": "CA-COR-006",
+            "document_label": "CA-COR-006 Marie 250g",
+            "raw_value": 17.75,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-006 Marie 250g 3 18 17.75"
+          },
+          {
+            "sku_id": "CA-COR-007",
+            "document_label": "CA-COR-007 Marie 300g Economy",
+            "raw_value": 19.02,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-007 Marie 300g Economy 3 18 19.02"
+          },
+          {
+            "sku_id": "CA-COR-008",
+            "document_label": "CA-COR-008 Sugar-Free Marie 200g",
+            "raw_value": 17.18,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-008 Sugar-Free Marie 200g 3 18 17.18"
+          },
+          {
+            "sku_id": "CA-COR-009",
+            "document_label": "CA-COR-009 Digestive 250g",
+            "raw_value": 18.55,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-009 Digestive 250g 3 18 18.55"
+          },
+          {
+            "sku_id": "CA-COR-010",
+            "document_label": "CA-COR-010 Milk Biscuit Rs.5 Value",
+            "raw_value": 23.82,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-010 Milk Biscuit Rs.5 Value 5 20 23.82"
+          },
+          {
+            "sku_id": "CA-COR-011",
+            "document_label": "CA-COR-011 Ginger Cookie 250g",
+            "raw_value": 17.69,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-011 Ginger Cookie 250g 3 18 17.69"
+          },
+          {
+            "sku_id": "CA-COR-012",
+            "document_label": "CA-COR-012 Ginger Cookie Rs.10",
+            "raw_value": 23.83,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-012 Ginger Cookie Rs.10 5 20 23.83"
+          },
+          {
+            "sku_id": "CA-COR-013",
+            "document_label": "CA-COR-013 Sweet & Salty Cracker 180g",
+            "raw_value": 16.76,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-013 Sweet & Salty Cracker 180g 3 18 16.76"
+          },
+          {
+            "sku_id": "CA-COR-014",
+            "document_label": "CA-COR-014 Sweet & Salty Family 700g",
+            "raw_value": 27.11,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-014 Sweet & Salty Family 700g 5 20 27.11"
+          },
+          {
+            "sku_id": "CA-COR-015",
+            "document_label": "CA-COR-015 Saunf Cracker 180g",
+            "raw_value": 17.04,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 1, table",
+            "source_excerpt": "CA-COR-015 Saunf Cracker 180g 3 18 17.04"
+          },
+          {
+            "sku_id": "CA-COR-016",
+            "document_label": "CA-COR-016 Butter Rusk 200g",
+            "raw_value": 30.24,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 5,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Page 2, table; Page 3 note (c)",
+            "source_excerpt": "CA-COR-016 Butter Rusk 200g 5 18 30.24; (c) Rusk cartons quoted on our standard BF-18 board"
+          },
+          {
+            "sku_id": "CA-COR-017",
+            "document_label": "CA-COR-017 Milk Rusk 200g",
+            "raw_value": 30.51,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 5,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Page 2, table; Page 3 note (c)",
+            "source_excerpt": "CA-COR-017 Milk Rusk 200g 5 18 30.51"
+          },
+          {
+            "sku_id": "CA-COR-018",
+            "document_label": "CA-COR-018 Premium Rusk 300g",
+            "raw_value": 33.22,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 5,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Page 2, table; Page 3 note (c)",
+            "source_excerpt": "CA-COR-018 Premium Rusk 300g 5 18 33.22"
+          },
+          {
+            "sku_id": "CA-COR-019",
+            "document_label": "CA-COR-019 Cake Rusk 150g",
+            "raw_value": 28.41,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 5,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Page 2, table; Page 3 note (c)",
+            "source_excerpt": "CA-COR-019 Cake Rusk 150g 5 18 28.41"
+          },
+          {
+            "sku_id": "CA-COR-020",
+            "document_label": "CA-COR-020 Sugar-Free Rusk 200g",
+            "raw_value": 30.09,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 5,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Page 2, table; Page 3 note (c)",
+            "source_excerpt": "CA-COR-020 Sugar-Free Rusk 200g 5 18 30.09"
+          },
+          {
+            "sku_id": "CA-COR-021",
+            "document_label": "CA-COR-021 Fruit Cake Slice 40g Die-Cut Display",
+            "raw_value": 12.67,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-021 Fruit Cake Slice 40g Die-Cut Display 3 20 12.67"
+          },
+          {
+            "sku_id": "CA-COR-022",
+            "document_label": "CA-COR-022 Choco Cake Slice 40g Die-Cut Display",
+            "raw_value": 12.89,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-022 Choco Cake Slice 40g Die-Cut Display 3 20 12.89"
+          },
+          {
+            "sku_id": "CA-COR-023",
+            "document_label": "CA-COR-023 Milk Cake Slice 40g Die-Cut Display",
+            "raw_value": 12.43,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 3,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-023 Milk Cake Slice 40g Die-Cut Display 3 20 12.43"
+          },
+          {
+            "sku_id": "CA-COR-024",
+            "document_label": "CA-COR-024 Cake Slice Master Shipper",
+            "raw_value": 34.88,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-024 Cake Slice Master Shipper 5 22 34.88"
+          },
+          {
+            "sku_id": "CA-COR-025",
+            "document_label": "CA-COR-025 Cream Roll 50g",
+            "raw_value": 25.82,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-025 Cream Roll 50g 5 20 25.82"
+          },
+          {
+            "sku_id": "CA-COR-026",
+            "document_label": "CA-COR-026 Butter Cookies 200g",
+            "raw_value": 25.42,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-026 Butter Cookies 200g 5 22 25.42"
+          },
+          {
+            "sku_id": "CA-COR-027",
+            "document_label": "CA-COR-027 Choco Wafers 120g",
+            "raw_value": 24.37,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-027 Choco Wafers 120g 5 20 24.37"
+          },
+          {
+            "sku_id": "CA-COR-028",
+            "document_label": "CA-COR-028 Savoury Bhujia 200g",
+            "raw_value": 26.86,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 20,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-028 Savoury Bhujia 200g 5 20 26.86"
+          },
+          {
+            "sku_id": "CA-COR-029",
+            "document_label": "CA-COR-029 Export High-ECT 7-Ply Container Carton",
+            "raw_value": 50.96,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 28,
+            "extracted_ply": 7,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-029 Export High-ECT 7-Ply Container Carton 7 28 50.96"
+          },
+          {
+            "sku_id": "CA-COR-030",
+            "document_label": "CA-COR-030 5-Ply Inner Corrugated Partition Pad Set",
+            "raw_value": 5.91,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 18,
+            "extracted_ply": 5,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Page 2, table",
+            "source_excerpt": "CA-COR-030 5-Ply Inner Corrugated Partition Pad Set 5 18 5.91"
+          }
+        ],
+        "terms": {
+          "freight_basis": "delivered",
+          "freight_note": "Rates below are firm for the quarter and delivered to your plants*. | (d) Plant 2 (Howrah) gate deliveries attract a Rs. 0.65/box freight surcharge. Plant 1 delivered free.",
+          "plant2_surcharge_inr_per_box": 0.65,
+          "stereo_fee_per_sku_inr": 4500,
+          "rebate_pct": 3.5,
+          "rebate_threshold_inr": 11000000,
+          "payment_days": 45,
+          "prompt_discount_pct": null,
+          "validity": "Q1 FY27",
+          "spec_notes": [
+            "(c) Rusk cartons quoted on our standard BF-18 board (as per previous contract). (Buyer requires BF-22 for CA-COR-016 to 020.)",
+            "Rate column header: Rate (Rs/box); BF column stated per line (18/20/22/28)."
+          ],
+          "other_notes": [
+            "Prices are ex-GST; GST @12% extra.",
+            "Payment: 45 days from date of invoice.",
+            "Quantity tolerance ±10%.",
+            "Disputes subject to Kolkata jurisdiction.",
+            "(a) One-time stereo plate & die setup charge of Rs. 4,500 per SKU, billed with first PO.",
+            "(b) 3.5% volume rebate applies only if total awarded quarterly PO value equals or exceeds Rs. 1,10,00,000.",
+            "Why Eastern Packwell: 6 own trucks, 48-hour gate delivery to Howrah plants; in-house die-cutting for display trays; food-grade water-based flexo inks (certificate enclosed); 94% OTIF over the last four quarters.",
+            "Rates 'firm for the quarter'. Quote ref RFX-CA-2027-Q1-COR dated 21 December 2026."
+          ]
+        },
+        "footnotes": [
+          {
+            "text": "* Subject to terms on page 3.",
+            "location": "Page 1, below table"
+          },
+          {
+            "text": "(a) One-time stereo plate & die setup charge of Rs. 4,500 per SKU, billed with first PO.",
+            "location": "Page 3"
+          },
+          {
+            "text": "(b) 3.5% volume rebate applies only if total awarded quarterly PO value equals or exceeds Rs. 1,10,00,000.",
+            "location": "Page 3"
+          },
+          {
+            "text": "(c) Rusk cartons quoted on our standard BF-18 board (as per previous contract).",
+            "location": "Page 3"
+          },
+          {
+            "text": "(d) Plant 2 (Howrah) gate deliveries attract a Rs. 0.65/box freight surcharge. Plant 1 delivered free.",
+            "location": "Page 3"
+          }
+        ]
+      },
+      "quality": {
+        "answers": [
+          {
+            "q_id": "Q1",
+            "answer": "Active; consent valid to March 2028",
+            "status": "met",
+            "reason": "Vendor says GSTIN and PAN are active and pollution consent runs to March 2028, past June 2027.",
+            "source_file": "eastern-questionnaire.pdf",
+            "source_excerpt": "GSTIN and PAN active. Pollution Control consent (West Bengal) valid to March 2028."
+          },
+          {
+            "q_id": "Q2",
+            "answer": "Ink certificate attached, valid to Oct 2027",
+            "status": "met",
+            "reason": "Certificate covers 15 Oct 2026 to 14 Oct 2027, which includes all of April to June 2027.",
+            "source_file": "eastern-ink-certificate.pdf",
+            "source_excerpt": "Valid from 15 Oct 2026 to 14 Oct 2027."
+          },
+          {
+            "q_id": "Q3",
+            "answer": "Accredited in-house lab report attached",
+            "status": "met",
+            "reason": "A test report from their accredited lab is attached with BF, ECT and Cobb results.",
+            "source_file": "eastern-lab-report.pdf",
+            "source_excerpt": "Burst factor (BF): 18.3 Edge crush (ECT): 6.4 kN/m Cobb, 30 min: 41 gsm"
+          },
+          {
+            "q_id": "Q4",
+            "answer": "Claims suitable; report shows 41 gsm",
+            "status": "not_met",
+            "reason": "The report shows Cobb of 41 gsm, above the 35 limit, whatever the vendor claims.",
+            "source_file": "eastern-lab-report.pdf",
+            "source_excerpt": "Cobb, 30 min: 41 gsm"
+          },
+          {
+            "q_id": "Q5",
+            "answer": "Own in-house flatbed die-cutter",
+            "status": "met",
+            "reason": "Vendor states it has its own flatbed die-cutter for the display trays.",
+            "source_file": "eastern-questionnaire.pdf",
+            "source_excerpt": "in-house flatbed die-cutter, available for the display trays."
+          },
+          {
+            "q_id": "Q6",
+            "answer": "94% on time; festive surge 20%",
+            "status": "partly",
+            "reason": "On-time-in-full of 94% is in the 90-94% band, and the festive surge is below +25%.",
+            "source_file": "eastern-questionnaire.pdf",
+            "source_excerpt": "94% on time in full over the last four quarters. Festive surge of 20% can be supported."
+          },
+          {
+            "q_id": "Q7",
+            "answer": "6 own trucks, 48-hour gate delivery",
+            "status": "met",
+            "reason": "Vendor states its own fleet delivers to the gate of both Howrah plants within 48 hours.",
+            "source_file": "eastern-questionnaire.pdf",
+            "source_excerpt": "6 own trucks, 48-hour gate delivery to both Howrah plants."
+          },
+          {
+            "q_id": "Q8",
+            "answer": "45 days credit; prices firm quarter",
+            "status": "met",
+            "reason": "Credit is 45 days and prices hold for the quarter.",
+            "source_file": "eastern-questionnaire.pdf",
+            "source_excerpt": "Credit: 45 days. Prices firm for the quarter."
+          }
+        ],
+        "documents": [
+          {
+            "file": "eastern-questionnaire.pdf",
+            "what_it_is": "Vendor's written questionnaire reply",
+            "valid_until": null,
+            "concern": "Claims the board suits monsoon transit, but the lab report's Cobb of 41 gsm is above the 35 limit."
+          },
+          {
+            "file": "eastern-ink-certificate.pdf",
+            "what_it_is": "Food-contact ink compliance certificate",
+            "valid_until": "2027-10-14",
+            "concern": null
+          },
+          {
+            "file": "eastern-lab-report.pdf",
+            "what_it_is": "Board test report (BF, ECT, Cobb)",
+            "valid_until": null,
+            "concern": "Cobb of 41 gsm fails the 35 gsm limit, contradicting the vendor's monsoon claim."
+          }
+        ]
+      },
+      "model": "sonnet",
+      "durationMs": 34768,
+      "extracted_at": "2026-12-23T14:22:51.079Z"
+    },
+    "VND-SURYA": {
+      "extraction": {
+        "vendor_name_on_document": "SURYA KRAFT & CARTONS",
+        "document_summary": "Commercial offer letter from Surya Kraft & Cartons (Jamshedpur) dated 22.12.2026 quoting per-box delivered prices for 27 of 30 SKUs for Q1 FY27; the three die-cut Cake Slice trays are declined.",
+        "lines": [
+          {
+            "sku_id": "CA-COR-001",
+            "document_label": "Cream Cracker 200g",
+            "raw_value": 17.39,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 2 (Crackers family)",
+            "source_excerpt": "Rs. 17.39 for the Cream Cracker 200g"
+          },
+          {
+            "sku_id": "CA-COR-002",
+            "document_label": "Cream Cracker 400g Family",
+            "raw_value": 20.68,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 2 (Crackers family)",
+            "source_excerpt": "Rs. 20.68 for the Cream Cracker 400g Family"
+          },
+          {
+            "sku_id": "CA-COR-003",
+            "document_label": "Herbs Cracker 200g",
+            "raw_value": 17.74,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 2 (Crackers family)",
+            "source_excerpt": "Rs. 17.74 for the Herbs Cracker 200g"
+          },
+          {
+            "sku_id": "CA-COR-004",
+            "document_label": "Spiced Cracker 200g",
+            "raw_value": 17.28,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 2 (Crackers family)",
+            "source_excerpt": "Rs. 17.28 for the Spiced Cracker 200g"
+          },
+          {
+            "sku_id": "CA-COR-005",
+            "document_label": "Cream Cracker Rs.10 Pouch",
+            "raw_value": 26.65,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 2 (Crackers family)",
+            "source_excerpt": "Rs. 26.65 for the Cream Cracker Rs.10 Pouch"
+          },
+          {
+            "sku_id": "CA-COR-006",
+            "document_label": "Marie 250g",
+            "raw_value": 18.83,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 3 (Marie and Digestive)",
+            "source_excerpt": "Rs. 18.83 for the Marie 250g"
+          },
+          {
+            "sku_id": "CA-COR-007",
+            "document_label": "Marie 300g Economy",
+            "raw_value": 20.15,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 3 (Marie and Digestive)",
+            "source_excerpt": "Rs. 20.15 for the Marie 300g Economy"
+          },
+          {
+            "sku_id": "CA-COR-008",
+            "document_label": "Sugar-Free Marie 200g",
+            "raw_value": 18.19,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 3 (Marie and Digestive)",
+            "source_excerpt": "Rs. 18.19 for the Sugar-Free Marie 200g"
+          },
+          {
+            "sku_id": "CA-COR-009",
+            "document_label": "Digestive 250g",
+            "raw_value": 19.23,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 3 (Marie and Digestive)",
+            "source_excerpt": "Rs. 19.23 for the Digestive 250g"
+          },
+          {
+            "sku_id": "CA-COR-010",
+            "document_label": "Milk Biscuit Rs.5 Value",
+            "raw_value": 24.66,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 3 (Marie and Digestive)",
+            "source_excerpt": "Rs. 24.66 for the Milk Biscuit Rs.5 Value"
+          },
+          {
+            "sku_id": "CA-COR-011",
+            "document_label": "Ginger Cookie 250g",
+            "raw_value": 18.9,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 4 (Cookies and Savoury)",
+            "source_excerpt": "Rs. 18.90 for the Ginger Cookie 250g"
+          },
+          {
+            "sku_id": "CA-COR-012",
+            "document_label": "Ginger Cookie Rs.10",
+            "raw_value": 25.43,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 4 (Cookies and Savoury)",
+            "source_excerpt": "Rs. 25.43 for the Ginger Cookie Rs.10"
+          },
+          {
+            "sku_id": "CA-COR-013",
+            "document_label": "Sweet & Salty Cracker 180g",
+            "raw_value": 17.87,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 4 (Cookies and Savoury)",
+            "source_excerpt": "Rs. 17.87 for the Sweet & Salty Cracker 180g"
+          },
+          {
+            "sku_id": "CA-COR-014",
+            "document_label": "Sweet & Salty Family 700g",
+            "raw_value": 28.88,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 4 (Cookies and Savoury)",
+            "source_excerpt": "Rs. 28.88 for the Sweet & Salty Family 700g"
+          },
+          {
+            "sku_id": "CA-COR-015",
+            "document_label": "Saunf Cracker 180g",
+            "raw_value": 18.13,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 4 (Cookies and Savoury)",
+            "source_excerpt": "Rs. 18.13 for the Saunf Cracker 180g"
+          },
+          {
+            "sku_id": "CA-COR-016",
+            "document_label": "Butter Rusk 200g",
+            "raw_value": 32.97,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Para 5 (Rusk heavy master cartons)",
+            "source_excerpt": "priced on BF-22 virgin kraft liner... Rs. 32.97 for the Butter Rusk 200g"
+          },
+          {
+            "sku_id": "CA-COR-017",
+            "document_label": "Milk Rusk 200g",
+            "raw_value": 33.12,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Para 5 (Rusk heavy master cartons)",
+            "source_excerpt": "priced on BF-22 virgin kraft liner... Rs. 33.12 for the Milk Rusk 200g"
+          },
+          {
+            "sku_id": "CA-COR-018",
+            "document_label": "Premium Rusk 300g",
+            "raw_value": 35.91,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Para 5 (Rusk heavy master cartons)",
+            "source_excerpt": "priced on BF-22 virgin kraft liner... Rs. 35.91 for the Premium Rusk 300g"
+          },
+          {
+            "sku_id": "CA-COR-019",
+            "document_label": "Cake Rusk 150g",
+            "raw_value": 30.59,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Para 5 (Rusk heavy master cartons)",
+            "source_excerpt": "priced on BF-22 virgin kraft liner... Rs. 30.59 for the Cake Rusk 150g"
+          },
+          {
+            "sku_id": "CA-COR-020",
+            "document_label": "Sugar-Free Rusk 200g",
+            "raw_value": 32.26,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "Para 5 (Rusk heavy master cartons)",
+            "source_excerpt": "priced on BF-22 virgin kraft liner... Rs. 32.26 for the Sugar-Free Rusk 200g"
+          },
+          {
+            "sku_id": "CA-COR-021",
+            "document_label": "Fruit Cake Slice 40g Die-Cut Display",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.98,
+            "alternative_readings": [],
+            "source_location": "Para 6",
+            "source_excerpt": "unable to quote for the three die-cut Cake Slice display trays (Fruit, Choco and Milk), as we do not have a flatbed die-cutter"
+          },
+          {
+            "sku_id": "CA-COR-022",
+            "document_label": "Choco Cake Slice 40g Die-Cut Display",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.98,
+            "alternative_readings": [],
+            "source_location": "Para 6",
+            "source_excerpt": "unable to quote for the three die-cut Cake Slice display trays (Fruit, Choco and Milk), as we do not have a flatbed die-cutter"
+          },
+          {
+            "sku_id": "CA-COR-023",
+            "document_label": "Milk Cake Slice 40g Die-Cut Display",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.98,
+            "alternative_readings": [],
+            "source_location": "Para 6",
+            "source_excerpt": "unable to quote for the three die-cut Cake Slice display trays (Fruit, Choco and Milk), as we do not have a flatbed die-cutter"
+          },
+          {
+            "sku_id": "CA-COR-024",
+            "document_label": "Cake Slice Master Shipper",
+            "raw_value": 38.73,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 7",
+            "source_excerpt": "Rs. 38.73 for the Cake Slice Master Shipper"
+          },
+          {
+            "sku_id": "CA-COR-025",
+            "document_label": "Cream Roll 50g",
+            "raw_value": 27.53,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 7",
+            "source_excerpt": "Rs. 27.53 for the Cream Roll 50g"
+          },
+          {
+            "sku_id": "CA-COR-026",
+            "document_label": "Butter Cookies 200g",
+            "raw_value": 27.09,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 8 (specialty and export)",
+            "source_excerpt": "Rs. 27.09 for the Butter Cookies 200g"
+          },
+          {
+            "sku_id": "CA-COR-027",
+            "document_label": "Choco Wafers 120g",
+            "raw_value": 25.94,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 8 (specialty and export)",
+            "source_excerpt": "Rs. 25.94 for the Choco Wafers 120g"
+          },
+          {
+            "sku_id": "CA-COR-028",
+            "document_label": "Savoury Bhujia 200g",
+            "raw_value": 28.56,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 8 (specialty and export)",
+            "source_excerpt": "Rs. 28.56 for the Savoury Bhujia 200g"
+          },
+          {
+            "sku_id": "CA-COR-029",
+            "document_label": "Export High-ECT 7-Ply Container Carton",
+            "raw_value": 54.14,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 8 (specialty and export)",
+            "source_excerpt": "Rs. 54.14 for the Export High-ECT 7-Ply Container Carton"
+          },
+          {
+            "sku_id": "CA-COR-030",
+            "document_label": "5-Ply Inner Corrugated Partition Pad Set",
+            "raw_value": 6.27,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.97,
+            "alternative_readings": [],
+            "source_location": "Para 8 (specialty and export)",
+            "source_excerpt": "Rs. 6.27 for the 5-Ply Inner Corrugated Partition Pad Set"
+          }
+        ],
+        "terms": {
+          "freight_basis": "delivered",
+          "freight_note": "All prices below are per box, delivered to your Plant 1 and Plant 2 gates in Howrah, exclusive of GST.",
+          "plant2_surcharge_inr_per_box": null,
+          "stereo_fee_per_sku_inr": null,
+          "rebate_pct": null,
+          "rebate_threshold_inr": null,
+          "payment_days": 60,
+          "prompt_discount_pct": 1.5,
+          "validity": null,
+          "spec_notes": [
+            "For the Rusk heavy master cartons we have priced on BF-22 virgin kraft liner as per your revised monsoon specification"
+          ],
+          "other_notes": [
+            "Prices exclusive of GST",
+            "payment 60 days from invoice",
+            "We additionally offer a 1.5% prompt-schedule discount if monthly release orders are placed before the 5th of each month.",
+            "Delivery by 3PL to both plants within 72 hours of schedule.",
+            "Unable to quote the three die-cut Cake Slice display trays (Fruit, Choco, Milk): no flatbed die-cutter at Jamshedpur unit; hope to add capability next year.",
+            "Offer dated 22.12.2026 referencing RFQ RFX-CA-2027-Q1-COR and follow-up call; no validity period stated.",
+            "BF not stated for non-Rusk items."
+          ]
+        },
+        "footnotes": []
+      },
+      "quality": {
+        "answers": [
+          {
+            "q_id": "Q1",
+            "answer": "GSTIN, PAN active; consent to June 2028",
+            "status": "met",
+            "reason": "Vendor states both are active and consent runs past June 2027.",
+            "source_file": "surya-questionnaire.docx",
+            "source_excerpt": "Jharkhand Pollution Control consent runs to June 2028"
+          },
+          {
+            "q_id": "Q2",
+            "answer": "Ink certificate attached, valid to May 2028",
+            "status": "met",
+            "reason": "Certificate covers all of April to June 2027.",
+            "source_file": "surya-ink-certificate.pdf",
+            "source_excerpt": "Valid from 01 Jun 2026 to 31 May 2028."
+          },
+          {
+            "q_id": "Q3",
+            "answer": "In-house lab report attached, Dec 2026",
+            "status": "met",
+            "reason": "In-house report shows burst, edge crush and Cobb.",
+            "source_file": "surya-lab-report.pdf",
+            "source_excerpt": "Surya Kraft in-house laboratory · Report date 08 Dec 2026"
+          },
+          {
+            "q_id": "Q4",
+            "answer": "Cobb about 34",
+            "status": "met",
+            "reason": "The report shows Cobb of 34 gsm, within the 35 limit.",
+            "source_file": "surya-lab-report.pdf",
+            "source_excerpt": "Cobb, 30 min: 34 gsm"
+          },
+          {
+            "q_id": "Q5",
+            "answer": "No flatbed die-cutter owned",
+            "status": "not_met",
+            "reason": "Vendor says it has no die-cutter and cannot make the trays.",
+            "source_file": "surya-questionnaire.docx",
+            "source_excerpt": "we do not own a flatbed die-cutter"
+          },
+          {
+            "q_id": "Q6",
+            "answer": "96% OTIF, +25% festive",
+            "status": "met",
+            "reason": "96% is above 95% and festive capacity is +25%.",
+            "source_file": "surya-questionnaire.docx",
+            "source_excerpt": "96 percent over four quarters, and we can support 25 percent extra"
+          },
+          {
+            "q_id": "Q7",
+            "answer": "Contracted 3PL, about 72 hours",
+            "status": "partly",
+            "reason": "Delivery is by a hired transporter, not own fleet, and slower than 48 hours.",
+            "source_file": "surya-questionnaire.docx",
+            "source_excerpt": "Deliveries to Howrah are by a contracted 3PL, normally within 72 hours"
+          },
+          {
+            "q_id": "Q8",
+            "answer": "60 days credit, rates held quarterly",
+            "status": "met",
+            "reason": "Credit is over 45 days and rates hold for the quarter.",
+            "source_file": "surya-questionnaire.docx",
+            "source_excerpt": "comfortable with 60 days credit and will hold rates for the quarter"
+          }
+        ],
+        "documents": [
+          {
+            "file": "surya-ink-certificate.pdf",
+            "what_it_is": "Food-contact ink compliance certificate",
+            "valid_until": "2028-05-31",
+            "concern": null
+          },
+          {
+            "file": "surya-lab-report.pdf",
+            "what_it_is": "In-house board test report",
+            "valid_until": null,
+            "concern": null
+          },
+          {
+            "file": "surya-questionnaire.docx",
+            "what_it_is": "Vendor questionnaire reply letter",
+            "valid_until": null,
+            "concern": null
+          }
+        ]
+      },
+      "model": "sonnet",
+      "durationMs": 26867,
+      "extracted_at": "2026-12-23T14:22:51.722Z"
+    },
+    "VND-GANESH": {
+      "extraction": {
+        "vendor_name_on_document": "SHREE GANESH BOX WORKS",
+        "document_summary": "Photographed WhatsApp handwritten-style rate list (dated 21/12/26) from Shree Ganesh Box Works, Sankrail, Howrah, with 23 corrugated box rates (rupees, mostly per box, some per bundle of 25), two smudged values, three hand-corrected values, and an ex-godown/GST-extra/cash-15d note.",
+        "lines": [
+          {
+            "sku_id": "CA-COR-001",
+            "document_label": "1. Cream Crk 200g MC",
+            "raw_value": 16.29,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 1",
+            "source_excerpt": "1. Cream Crk 200g MC ..........16.29"
+          },
+          {
+            "sku_id": "CA-COR-002",
+            "document_label": "2. Cream Crk 400g Fam",
+            "raw_value": 486,
+            "raw_uom": "per_bundle_25",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.92,
+            "alternative_readings": [],
+            "source_location": "Line 2",
+            "source_excerpt": "486/bdl (25 pcs)"
+          },
+          {
+            "sku_id": "CA-COR-003",
+            "document_label": "3. Herbs Crk 200g",
+            "raw_value": 16.71,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.9,
+            "alternative_readings": [
+              17.11
+            ],
+            "source_location": "Line 3",
+            "source_excerpt": "17.11 struck out, handwritten 16.71"
+          },
+          {
+            "sku_id": "CA-COR-004",
+            "document_label": "4. Spiced Crk 200g",
+            "raw_value": 16.32,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 4",
+            "source_excerpt": "4. Spiced Crk 200g ..........16.32"
+          },
+          {
+            "sku_id": "CA-COR-005",
+            "document_label": "5. Crk Rs10 pouch 5ply",
+            "raw_value": 25.24,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 5",
+            "source_excerpt": "5. Crk Rs10 pouch 5ply ........25.24"
+          },
+          {
+            "sku_id": "CA-COR-006",
+            "document_label": "6. Marie 250",
+            "raw_value": 13.9,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.45,
+            "alternative_readings": [
+              15.9,
+              18.9,
+              17.9,
+              13.9
+            ],
+            "source_location": "Line 6 (smudged)",
+            "source_excerpt": "6. Marie 250 ....... 1?.90 /- (second digit blurred, reads like 13.90)"
+          },
+          {
+            "sku_id": "CA-COR-007",
+            "document_label": "7. Marie 300 eco",
+            "raw_value": 480,
+            "raw_uom": "per_bundle_25",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.92,
+            "alternative_readings": [],
+            "source_location": "Line 7",
+            "source_excerpt": "480/bdl (25 pcs)"
+          },
+          {
+            "sku_id": "CA-COR-008",
+            "document_label": "8. SF Marie 200",
+            "raw_value": 17.36,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 8",
+            "source_excerpt": "8. SF Marie 200 ..........17.36"
+          },
+          {
+            "sku_id": "CA-COR-009",
+            "document_label": "9. Digestive 250",
+            "raw_value": 18.78,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 9",
+            "source_excerpt": "9. Digestive 250 ..........18.78"
+          },
+          {
+            "sku_id": "CA-COR-010",
+            "document_label": "10. Milk Bisc Rs5 5ply",
+            "raw_value": 24.15,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 10",
+            "source_excerpt": "10. Milk Bisc Rs5 5ply ........24.15"
+          },
+          {
+            "sku_id": "CA-COR-011",
+            "document_label": "11. Ginger 250",
+            "raw_value": 464,
+            "raw_uom": "per_bundle_25",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.92,
+            "alternative_readings": [],
+            "source_location": "Line 11",
+            "source_excerpt": "464/bdl (25 pcs)"
+          },
+          {
+            "sku_id": "CA-COR-012",
+            "document_label": "12. Ginger Rs10 5ply",
+            "raw_value": 23.74,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [
+              24.14
+            ],
+            "source_location": "Line 12",
+            "source_excerpt": "24.14 struck out, handwritten 23.74"
+          },
+          {
+            "sku_id": "CA-COR-013",
+            "document_label": "13. S&S Crk 180",
+            "raw_value": 418,
+            "raw_uom": "per_bundle_25",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.92,
+            "alternative_readings": [],
+            "source_location": "Line 13",
+            "source_excerpt": "418/bdl (25 pcs)"
+          },
+          {
+            "sku_id": "CA-COR-014",
+            "document_label": "14. S&S Family 700 5ply",
+            "raw_value": 27.1,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 14",
+            "source_excerpt": "14. S&S Family 700 5ply .......27.10"
+          },
+          {
+            "sku_id": "CA-COR-015",
+            "document_label": "15. Saunf 180",
+            "raw_value": 17.06,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 15",
+            "source_excerpt": "15. Saunf 180 ..........17.06"
+          },
+          {
+            "sku_id": "CA-COR-016",
+            "document_label": "16. Butter Rusk 200",
+            "raw_value": 30.34,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 16",
+            "source_excerpt": "16. Butter Rusk 200 ..........30.34"
+          },
+          {
+            "sku_id": "CA-COR-017",
+            "document_label": "17. Milk Rusk 200",
+            "raw_value": 30.66,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 17",
+            "source_excerpt": "17. Milk Rusk 200 ..........30.66"
+          },
+          {
+            "sku_id": "CA-COR-018",
+            "document_label": "18. Prem Rusk 300",
+            "raw_value": 33.4,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.5,
+            "alternative_readings": [
+              23.4,
+              38.4,
+              33.4,
+              35.4
+            ],
+            "source_location": "Line 18 (smudged)",
+            "source_excerpt": "18. Prem Rusk 300 ....... ??.40 /- (first digits blurred, reads like 33.40)"
+          },
+          {
+            "sku_id": "CA-COR-019",
+            "document_label": "19. Cake Rusk 150",
+            "raw_value": 28.64,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 19",
+            "source_excerpt": "19. Cake Rusk 150 ..........28.64"
+          },
+          {
+            "sku_id": "CA-COR-020",
+            "document_label": "20. SF Rusk 200",
+            "raw_value": 30.38,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 20",
+            "source_excerpt": "20. SF Rusk 200 ..........30.38"
+          },
+          {
+            "sku_id": "CA-COR-021",
+            "document_label": "(not quoted)",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "n/a",
+            "source_excerpt": "No Fruit Cake Slice 40g die-cut display line on rate list"
+          },
+          {
+            "sku_id": "CA-COR-022",
+            "document_label": "(not quoted)",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "n/a",
+            "source_excerpt": "No Choco Cake Slice 40g die-cut display line on rate list"
+          },
+          {
+            "sku_id": "CA-COR-023",
+            "document_label": "(not quoted)",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "n/a",
+            "source_excerpt": "No Milk Cake Slice 40g die-cut display line on rate list"
+          },
+          {
+            "sku_id": "CA-COR-024",
+            "document_label": "21. Cake Slice Master 5ply",
+            "raw_value": 36.62,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.88,
+            "alternative_readings": [],
+            "source_location": "Line 21",
+            "source_excerpt": "21. Cake Slice Master 5ply ....36.62"
+          },
+          {
+            "sku_id": "CA-COR-025",
+            "document_label": "22. Cream Roll 50g",
+            "raw_value": 25.74,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.9,
+            "alternative_readings": [
+              26.14
+            ],
+            "source_location": "Line 22",
+            "source_excerpt": "26.14 struck out, handwritten 25.74"
+          },
+          {
+            "sku_id": "CA-COR-026",
+            "document_label": "(not quoted)",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "n/a",
+            "source_excerpt": "No Butter Cookies 200g line on rate list"
+          },
+          {
+            "sku_id": "CA-COR-027",
+            "document_label": "(not quoted)",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "n/a",
+            "source_excerpt": "No Choco Wafers 120g line on rate list"
+          },
+          {
+            "sku_id": "CA-COR-028",
+            "document_label": "(not quoted)",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "n/a",
+            "source_excerpt": "No Savoury Bhujia 200g line on rate list"
+          },
+          {
+            "sku_id": "CA-COR-029",
+            "document_label": "(not quoted)",
+            "raw_value": null,
+            "raw_uom": "missing",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "n/a",
+            "source_excerpt": "No Export 7-ply container carton line on rate list"
+          },
+          {
+            "sku_id": "CA-COR-030",
+            "document_label": "23. Partition pad 5ply",
+            "raw_value": 5.94,
+            "raw_uom": "per_box",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.85,
+            "alternative_readings": [],
+            "source_location": "Line 23",
+            "source_excerpt": "23. Partition pad 5ply ........5.94"
+          }
+        ],
+        "terms": {
+          "freight_basis": "ex_works",
+          "freight_note": "Rate ex-Sankrail godown, GST extra, cash/15d",
+          "plant2_surcharge_inr_per_box": null,
+          "stereo_fee_per_sku_inr": null,
+          "rebate_pct": null,
+          "rebate_threshold_inr": null,
+          "payment_days": 15,
+          "prompt_discount_pct": null,
+          "validity": null,
+          "spec_notes": [
+            "No BF / board grade stated anywhere on the document; only ply is noted on some lines (5ply)."
+          ],
+          "other_notes": [
+            "Rate list dated 21/12/26, addressed 'for Company A', signed '- Ganesh da', mobile masked 98XXXXXX21",
+            "Column header 'Rate Rs'; no unit stated for per-piece lines (assumed per box); some lines are per bundle of 25 pcs",
+            "'cash/15d' is ambiguous (cash payment vs 15 days credit); read as 15 days",
+            "7 SKUs not quoted: CA-COR-021, 022, 023, 026, 027, 028, 029",
+            "Handwritten corrections on lines 3, 12, 22; smudged values on lines 6 and 18"
+          ]
+        },
+        "footnotes": [
+          {
+            "text": "Rate ex-Sankrail godown, GST extra, cash/15d",
+            "location": "Handwritten note at bottom of page"
+          },
+          {
+            "text": "(25 pcs)",
+            "location": "Next to bundle rates on lines 2, 7, 11, 13"
+          },
+          {
+            "text": "RATE LIST — Corrugated (for Company A) Dt 21/12/26",
+            "location": "Header"
+          }
+        ]
+      },
+      "quality": {
+        "answers": [
+          {
+            "q_id": "Q1",
+            "answer": "GST, PAN ok; consent till end 2027",
+            "status": "met",
+            "reason": "Vendor says GST and PAN are fine and pollution consent runs to end of 2027, which is past June 2027.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "GST PAN ok hai, pollution consent bhi hai 2027 end tak"
+          },
+          {
+            "q_id": "Q2",
+            "answer": "No ink certificate yet; applied",
+            "status": "not_met",
+            "reason": "No ink certificate is attached. Vendor says it is applied for and due next month.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "ink food grade certificate abhi nahi hai sir, apply kiya hai"
+          },
+          {
+            "q_id": "Q3",
+            "answer": "No lab, no test report",
+            "status": "not_met",
+            "reason": "Vendor says they have no lab and no test report.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "lab nahi hai apna, test report nahi hai"
+          },
+          {
+            "q_id": "Q4",
+            "answer": "Better paper used; number unknown",
+            "status": "not_met",
+            "reason": "No moisture number is known and no report is attached.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "monsoon ke liye achha kagaz lagate hai, number pata nahi"
+          },
+          {
+            "q_id": "Q5",
+            "answer": "Die cutting is outsourced",
+            "status": "partly",
+            "reason": "Vendor sends die cutting outside, so no own flatbed die-cutter.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "die cutting bahar se karwate hai"
+          },
+          {
+            "q_id": "Q6",
+            "answer": "88% on time; festive extra vague",
+            "status": "not_met",
+            "reason": "On-time is 88%, below 90%. Festive extra is not given as +25%.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "time pe 88 percent. festive me thoda extra ho jayega"
+          },
+          {
+            "q_id": "Q7",
+            "answer": "Local tempo; we should send truck",
+            "status": "not_met",
+            "reason": "No own fleet or arranged truck. Vendor prefers that we send our vehicle, so we collect.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "local tempo hai, aap gaadi bhejo to better"
+          },
+          {
+            "q_id": "Q8",
+            "answer": "Cash or 15 days maximum",
+            "status": "not_met",
+            "reason": "Credit is 15 days at most, below 30 days. No rate lock mentioned.",
+            "source_file": "ganesh-questionnaire-whatsapp.txt",
+            "source_excerpt": "payment cash ya 15 din max"
+          }
+        ],
+        "documents": [
+          {
+            "file": "ganesh-questionnaire-whatsapp.txt",
+            "what_it_is": "Vendor WhatsApp chat replies",
+            "valid_until": null,
+            "concern": "Vendor says a local tempo exists, but that does not clearly show own gate delivery."
+          }
+        ]
+      },
+      "model": "sonnet",
+      "durationMs": 34981,
+      "extracted_at": "2026-12-23T14:22:51.402Z"
+    },
+    "VND-HOOGHLY": {
+      "extraction": {
+        "vendor_name_on_document": "Hooghly Packaging Co., Bandel",
+        "document_summary": "Call transcript (22-Dec-2026) and WhatsApp export-desk messages from Hooghly Packaging giving per-kg rates by ply (₹38 3-ply, ₹42 5-ply), 'same as last year' for die-cut display trays, and USD per 1000 boxes for four export SKUs, with freight extra.",
+        "lines": [
+          {
+            "sku_id": "CA-COR-001",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply, Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-002",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-003",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-004",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-005",
+            "document_label": "5-ply (Rs 42 per kg)",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply."
+          },
+          {
+            "sku_id": "CA-COR-006",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-007",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-008",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-009",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-010",
+            "document_label": "5-ply (Rs 42 per kg)",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply."
+          },
+          {
+            "sku_id": "CA-COR-011",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-012",
+            "document_label": "5-ply (Rs 42 per kg)",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply."
+          },
+          {
+            "sku_id": "CA-COR-013",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-014",
+            "document_label": "5-ply (Rs 42 per kg)",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply."
+          },
+          {
+            "sku_id": "CA-COR-015",
+            "document_label": "3-ply (Rs 38 per kg)",
+            "raw_value": 38,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 3,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 38 per kg for the 3-ply."
+          },
+          {
+            "sku_id": "CA-COR-016",
+            "document_label": "5-ply (Rs 42 per kg) – rusk cartons",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [00:31], [01:12]",
+            "source_excerpt": "BF-22 for rusk no problem, we will do virgin liner. ... Rs 42 per kg for the 5-ply"
+          },
+          {
+            "sku_id": "CA-COR-017",
+            "document_label": "5-ply (Rs 42 per kg) – rusk cartons",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [00:31], [01:12]",
+            "source_excerpt": "BF-22 for rusk no problem, we will do virgin liner. ... Rs 42 per kg for the 5-ply"
+          },
+          {
+            "sku_id": "CA-COR-018",
+            "document_label": "5-ply (Rs 42 per kg) – rusk cartons",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [00:31], [01:12]",
+            "source_excerpt": "BF-22 for rusk no problem, we will do virgin liner. ... Rs 42 per kg for the 5-ply"
+          },
+          {
+            "sku_id": "CA-COR-019",
+            "document_label": "5-ply (Rs 42 per kg) – rusk cartons",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [00:31], [01:12]",
+            "source_excerpt": "BF-22 for rusk no problem, we will do virgin liner. ... Rs 42 per kg for the 5-ply"
+          },
+          {
+            "sku_id": "CA-COR-020",
+            "document_label": "5-ply (Rs 42 per kg) – rusk cartons",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": 22,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [00:31], [01:12]",
+            "source_excerpt": "BF-22 for rusk no problem, we will do virgin liner. ... Rs 42 per kg for the 5-ply"
+          },
+          {
+            "sku_id": "CA-COR-021",
+            "document_label": "Die-cut display trays (cake slice)",
+            "raw_value": null,
+            "raw_uom": "same_as_q4",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [02:41]-[02:46]",
+            "source_excerpt": "Display trays rest same as last year. No change."
+          },
+          {
+            "sku_id": "CA-COR-022",
+            "document_label": "Die-cut display trays (cake slice)",
+            "raw_value": null,
+            "raw_uom": "same_as_q4",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [02:41]-[02:46]",
+            "source_excerpt": "Display trays rest same as last year. No change."
+          },
+          {
+            "sku_id": "CA-COR-023",
+            "document_label": "Die-cut display trays (cake slice)",
+            "raw_value": null,
+            "raw_uom": "same_as_q4",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [02:41]-[02:46]",
+            "source_excerpt": "Display trays rest same as last year. No change."
+          },
+          {
+            "sku_id": "CA-COR-024",
+            "document_label": "Cake Slice Master Shipper (not named; covered by 5-ply rate, possibly 'cake slice ones')",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.6,
+            "alternative_readings": [
+              37.8
+            ],
+            "source_location": "Call [01:12], [02:41]-[02:46]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply. ... Display trays rest same as last year."
+          },
+          {
+            "sku_id": "CA-COR-025",
+            "document_label": "5-ply (Rs 42 per kg)",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.9,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply."
+          },
+          {
+            "sku_id": "CA-COR-026",
+            "document_label": "CA-COR-026 Butter Cookies 200g",
+            "raw_value": 312,
+            "raw_uom": "usd_per_1000",
+            "raw_currency": "USD",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "WhatsApp 22/12/26 4:12 PM",
+            "source_excerpt": "CA-COR-026 Butter Cookies 200g - USD 312 per 1000 boxes"
+          },
+          {
+            "sku_id": "CA-COR-027",
+            "document_label": "CA-COR-027 Choco Wafers 120g",
+            "raw_value": 298,
+            "raw_uom": "usd_per_1000",
+            "raw_currency": "USD",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "WhatsApp 22/12/26 4:13 PM",
+            "source_excerpt": "CA-COR-027 Choco Wafers 120g - USD 298 per 1000 boxes"
+          },
+          {
+            "sku_id": "CA-COR-028",
+            "document_label": "CA-COR-028 Savoury Bhujia 200g",
+            "raw_value": 326,
+            "raw_uom": "usd_per_1000",
+            "raw_currency": "USD",
+            "extracted_bf": null,
+            "extracted_ply": null,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "WhatsApp 22/12/26 4:14 PM",
+            "source_excerpt": "CA-COR-028 Savoury Bhujia 200g - USD 326 per 1000 boxes"
+          },
+          {
+            "sku_id": "CA-COR-029",
+            "document_label": "CA-COR-029 Export High-ECT 7-Ply Container Carton",
+            "raw_value": 605,
+            "raw_uom": "usd_per_1000",
+            "raw_currency": "USD",
+            "extracted_bf": null,
+            "extracted_ply": 7,
+            "confidence": 0.95,
+            "alternative_readings": [],
+            "source_location": "WhatsApp 22/12/26 4:15 PM",
+            "source_excerpt": "CA-COR-029 Export High-ECT 7-Ply Container Carton - USD 605 per 1000 boxes"
+          },
+          {
+            "sku_id": "CA-COR-030",
+            "document_label": "5-ply (Rs 42 per kg) – inner partition pad set (inferred by ply)",
+            "raw_value": 42,
+            "raw_uom": "per_kg",
+            "raw_currency": "INR",
+            "extracted_bf": null,
+            "extracted_ply": 5,
+            "confidence": 0.85,
+            "alternative_readings": [],
+            "source_location": "Call [01:12]",
+            "source_excerpt": "Rs 42 per kg for the 5-ply."
+          }
+        ],
+        "terms": {
+          "freight_basis": "extra_beyond_distance",
+          "freight_note": "Freight extra beyond 40 km from our Bandel godown. Your plants are more than that, so freight will come. / Depends on truck loading, I will confirm. Same as what others charge. / Freight extra as per call.",
+          "plant2_surcharge_inr_per_box": null,
+          "stereo_fee_per_sku_inr": null,
+          "rebate_pct": null,
+          "rebate_threshold_inr": null,
+          "payment_days": 45,
+          "prompt_discount_pct": null,
+          "validity": "Rates valid Q1.",
+          "spec_notes": [
+            "BF-22 for rusk no problem, we will do virgin liner.",
+            "Same box weights as your engineering sheet.",
+            "BF stated only for rusk cartons (BF-22); no BF stated for other SKUs."
+          ],
+          "other_notes": [
+            "Board has gone up though.",
+            "Freight per box not quantified: 'Depends on truck loading, I will confirm.'",
+            "Export desk prices in dollars (CA-COR-026 to 029); no exchange rate stated.",
+            "Payment 45 days as usual.",
+            "Send PO soon, festive season is coming.",
+            "CA-COR-024 master shipper mapping is uncertain: not explicitly named; treated as 5-ply per-kg, though it may fall under 'display trays rest same as last year'."
+          ]
+        },
+        "footnotes": [
+          {
+            "text": "Freight extra as per call. Rates valid Q1.",
+            "location": "WhatsApp 22/12/26 4:15 PM"
+          }
+        ]
+      },
+      "quality": {
+        "answers": [
+          {
+            "q_id": "Q1",
+            "answer": "All papers in order, consent till Dec 2027",
+            "status": "met",
+            "reason": "Vendor says GSTIN and PAN are fine and pollution consent runs to Dec 2027, past June 2027.",
+            "source_file": "hooghly-questionnaire-email.txt",
+            "source_excerpt": "GSTIN, PAN, pollution consent till Dec 2027."
+          },
+          {
+            "q_id": "Q2",
+            "answer": "Ink certificate attached",
+            "status": "unsure",
+            "reason": "The certificate ends 31 Mar 2027, so it does not cover April to June 2027.",
+            "source_file": "hooghly-ink-certificate.pdf",
+            "source_excerpt": "Valid from 01 Apr 2025 to 31 Mar 2027."
+          },
+          {
+            "q_id": "Q3",
+            "answer": "Own lab report attached",
+            "status": "met",
+            "reason": "An in-house lab report with burst, edge crush and Cobb is attached.",
+            "source_file": "hooghly-lab-report.pdf",
+            "source_excerpt": "Hooghly Packaging in-house laboratory · Report date 05 Dec 2026"
+          },
+          {
+            "q_id": "Q4",
+            "answer": "Yes, supplied last quarter",
+            "status": "met",
+            "reason": "The report shows Cobb of 33 gsm, within the 35 limit.",
+            "source_file": "hooghly-lab-report.pdf",
+            "source_excerpt": "Cobb, 30 min: 33 gsm"
+          },
+          {
+            "q_id": "Q5",
+            "answer": "Flatbed die-cutter in house",
+            "status": "met",
+            "reason": "Vendor states its own flatbed die-cutter.",
+            "source_file": "hooghly-questionnaire-email.txt",
+            "source_excerpt": "Die cutter flatbed is in house."
+          },
+          {
+            "q_id": "Q6",
+            "answer": "95% on time, festive +25%",
+            "status": "met",
+            "reason": "Vendor states 95% on-time-in-full and +25% festive capacity.",
+            "source_file": "hooghly-questionnaire-email.txt",
+            "source_excerpt": "On time in full 95%, festive +25% no problem."
+          },
+          {
+            "q_id": "Q7",
+            "answer": "Ex works; can arrange a truck",
+            "status": "partly",
+            "reason": "Delivery is ex works, but vendor can arrange a truck (freight extra). No own fleet or 48-hour promise.",
+            "source_file": "hooghly-questionnaire-email.txt",
+            "source_excerpt": "We can arrange a truck, freight extra beyond 40 km."
+          },
+          {
+            "q_id": "Q8",
+            "answer": "45 days credit, rates valid quarter",
+            "status": "met",
+            "reason": "Credit is 45 days and rates hold for the quarter.",
+            "source_file": "hooghly-questionnaire-email.txt",
+            "source_excerpt": "45 days credit is fine, rates valid for the quarter."
+          }
+        ],
+        "documents": [
+          {
+            "file": "hooghly-ink-certificate.pdf",
+            "what_it_is": "Food-contact ink compliance certificate",
+            "valid_until": "2027-03-31",
+            "concern": "Expires 31 Mar 2027, before April to June 2027 starts."
+          },
+          {
+            "file": "hooghly-lab-report.pdf",
+            "what_it_is": "In-house board test report",
+            "valid_until": null,
+            "concern": null
+          }
+        ]
+      },
+      "model": "sonnet",
+      "durationMs": 34631,
+      "extracted_at": "2026-12-23T14:22:51.456Z"
+    }
+  },
+  "copilot": {
+    "brief": "Need Q1 FY27 corrugated cartons for Plant 1 & Plant 2 (Howrah, ~62/38 split). Festive ramp coming and Rusk breakage was bad last monsoon.",
+    "clarify": {
+      "understanding": "You need Q1 FY27 corrugated cartons for both Howrah plants, with stronger Rusk boxes and a festive volume rise.",
+      "questions": [
+        {
+          "id": "Q-1",
+          "question": "Should all Rusk and Cake Slice master cartons be tendered at BF-22 only?",
+          "why_it_matters": "Last monsoon BF-18 Rusk boxes had 4.2% crush damage against a 1.1% target.",
+          "citations": [
+            "RULE-SPEC-01",
+            "DOC-SOP-PKG-04",
+            "DOC-QA-LOG-26"
+          ],
+          "options": [
+            "Yes, BF-22 only, with lab proof",
+            "BF-22 base, allow priced BF-24 option",
+            "No, keep BF-18 and accept risk"
+          ]
+        },
+        {
+          "id": "Q-2",
+          "question": "Should we cap any one vendor at 55% of spend?",
+          "why_it_matters": "Our limit is 55% per vendor, and the festive rise could push one vendor over it.",
+          "citations": [
+            "RULE-AWARD-01",
+            "DOC-FIN-POL-12"
+          ],
+          "options": [
+            "Yes, use our recommended split at 55%",
+            "Cap lower, such as 45%, for festive risk",
+            "Single vendor needs a VP waiver"
+          ]
+        },
+        {
+          "id": "Q-3",
+          "question": "How should we reach Ganesh and Hooghly, who don't use email?",
+          "why_it_matters": "Ganesh was not invited last quarter, and Hooghly only quotes by voice and WhatsApp.",
+          "citations": [
+            "DOC-VND-DIR",
+            "DOC-PO-Q4FY26",
+            "RULE-NORM-03"
+          ],
+          "options": [
+            "Send RFx by WhatsApp and call, log replies",
+            "Email vendors only, skip these two",
+            "Buyer collects their quotes by phone"
+          ]
+        },
+        {
+          "id": "Q-4",
+          "question": "Which vendors can quote the die-cut Cake Slice trays?",
+          "why_it_matters": "Only vendors with an in-house flatbed die-cutter, with ±1 mm creasing, can supply these trays.",
+          "citations": [
+            "RULE-SPEC-02",
+            "DOC-SOP-PKG-04",
+            "DEF-QUALIFIED-VENDOR"
+          ],
+          "options": [
+            "Only vendors proving in-house die-cutting",
+            "Allow outsourced die-cutting with buyer approval",
+            "Split trays into a separate lot"
+          ]
+        }
+      ]
+    },
+    "answers": [
+      {
+        "question": "Should all Rusk and Cake Slice master cartons be tendered at BF-22 only?",
+        "answer": "Yes, BF-22 only, with lab proof"
+      },
+      {
+        "question": "Should we cap any one vendor at 55% of spend?",
+        "answer": "Yes, use our recommended split at 55%"
+      },
+      {
+        "question": "How should we reach Ganesh and Hooghly, who don't use email?",
+        "answer": "Send RFx by WhatsApp and call, log replies"
+      },
+      {
+        "question": "Which vendors can quote the die-cut Cake Slice trays?",
+        "answer": "Only vendors proving in-house die-cutting"
+      }
+    ],
+    "generate": {
+      "title": "Q1 FY27 Corrugated Cartons, East Hub Howrah",
+      "scope_summary": "We invite quotes for 30 corrugated carton items for our Plant 1 and Plant 2 in Howrah for Q1 FY27, with a festive volume ramp. Rusk and Cake Slice master cartons must be stronger board (BF-22) with lab proof.",
+      "sections": [
+        {
+          "heading": "Delivery",
+          "body": "Quote a price delivered to the gate of Plant 1 and Plant 2 in Howrah, ex-GST. Plan for a festive surge of 25% more volume, and delivery to either plant within 48 hours of a call-off. Volumes are split about 62% Plant 1 and 38% Plant 2.",
+          "citations": [
+            "DOC-PO-Q4FY26",
+            "DEF-LANDED-COST",
+            "Q6",
+            "Q7"
+          ]
+        },
+        {
+          "heading": "Specs",
+          "body": "Rusk cartons and the Cake Slice master shipper must be BF-22 or stronger, with a virgin top liner. Any lower board on these items will be rejected. Cake Slice display trays must be die-cut on your own flatbed die-cutter, with creasing within ±1 mm. All inks must be food-grade, water-based flexo.",
+          "citations": [
+            "DOC-SOP-PKG-04",
+            "RULE-SPEC-01",
+            "RULE-SPEC-02"
+          ]
+        },
+        {
+          "heading": "Quality",
+          "body": "For May to October transit, fragile cartons must pass the moisture test (Cobb 35 gsm or less in 30 minutes). Attach BF, ECT and Cobb lab reports from your own lab or an NABL-accredited lab. Box weights are fixed by our engineering master, so do not quote on your own weights.",
+          "citations": [
+            "DOC-SOP-PKG-04",
+            "DEF-BOX-WEIGHT",
+            "DEF-QUALIFIED-VENDOR",
+            "Q3",
+            "Q4"
+          ]
+        },
+        {
+          "heading": "Submission format",
+          "body": "Quote in rupees per box for each item, and state the unit clearly. Show base price, freight, and any one-time fees on separate lines. You may quote some items only, but say clearly which ones.",
+          "citations": [
+            "RULE-NORM-01",
+            "RULE-NORM-02",
+            "RULE-NORM-03",
+            "RULE-NORM-05",
+            "DOC-VND-DIR"
+          ]
+        }
+      ],
+      "commercial_clauses": [
+        {
+          "clause": "Freight must be quoted for each plant, with any Plant 2 extra charge shown separately; \"freight extra\" or ex-godown quotes will not be treated as zero freight.",
+          "citations": [
+            "RULE-NORM-03",
+            "DEF-LANDED-COST"
+          ]
+        },
+        {
+          "clause": "One-time stereo, plate and die charges must be stated per item and will be spread over the quarter's quantity for that item, and we own all stereos and dies once paid for.",
+          "citations": [
+            "RULE-NORM-05",
+            "DEF-LANDED-COST"
+          ]
+        },
+        {
+          "clause": "Volume rebates must state the spend level needed and will count only if your awarded spend reaches that level.",
+          "citations": [
+            "RULE-NORM-05",
+            "DEF-LANDED-COST"
+          ]
+        },
+        {
+          "clause": "Please quote in rupees, and any dollar quote will be converted at our fixed rate of ₹86.40 per dollar.",
+          "citations": [
+            "DOC-FIN-POL-12",
+            "RULE-NORM-02"
+          ]
+        },
+        {
+          "clause": "Standard credit is 45 days, 60 days is preferred, and your rates must be locked for the whole quarter.",
+          "citations": [
+            "DOC-FIN-POL-12",
+            "Q8"
+          ]
+        },
+        {
+          "clause": "Replies such as \"same as last year\" are not accepted, so please give a fresh price for every item you quote.",
+          "citations": [
+            "RULE-NORM-04"
+          ]
+        }
+      ],
+      "questionnaire_focus": [
+        {
+          "q_id": "Q1",
+          "emphasis": "Ask for GSTIN, PAN and valid pollution consent; this is a must-pass question.",
+          "citations": [
+            "DEF-QUALIFIED-VENDOR",
+            "Q1"
+          ]
+        },
+        {
+          "q_id": "Q2",
+          "emphasis": "Ask for the food-grade water-based ink and FSSAI certificate to be attached; this is a must-pass question.",
+          "citations": [
+            "DOC-SOP-PKG-04",
+            "DEF-QUALIFIED-VENDOR",
+            "Q2"
+          ]
+        },
+        {
+          "q_id": "Q3",
+          "emphasis": "Ask for actual BF, ECT and Cobb lab reports, since BF-22 needs lab proof; this is a must-pass question.",
+          "citations": [
+            "RULE-SPEC-01",
+            "DEF-QUALIFIED-VENDOR",
+            "Q3"
+          ]
+        },
+        {
+          "q_id": "Q4",
+          "emphasis": "Ask for proof of the moisture barrier for the May to October monsoon transit.",
+          "citations": [
+            "DOC-SOP-PKG-04",
+            "Q4"
+          ]
+        },
+        {
+          "q_id": "Q5",
+          "emphasis": "Ask for proof of an in-house flatbed die-cutter for the three Cake Slice display trays, such as photos or machine details.",
+          "citations": [
+            "RULE-SPEC-02",
+            "DOC-SOP-PKG-04",
+            "Q5"
+          ]
+        },
+        {
+          "q_id": "Q6",
+          "emphasis": "Ask for on-time delivery record over the last 4 quarters and capacity for a 25% festive surge.",
+          "citations": [
+            "Q6"
+          ]
+        },
+        {
+          "q_id": "Q7",
+          "emphasis": "Ask for own vehicles to both Howrah plants within 48 hours.",
+          "citations": [
+            "Q7",
+            "DOC-VND-DIR"
+          ]
+        },
+        {
+          "q_id": "Q8",
+          "emphasis": "Ask for the credit days offered and agreement to a quarterly rate lock.",
+          "citations": [
+            "Q8",
+            "DOC-FIN-POL-12"
+          ]
+        }
+      ],
+      "spec_overrides": [
+        {
+          "sku_ids": [
+            "CA-COR-016",
+            "CA-COR-017",
+            "CA-COR-018",
+            "CA-COR-019",
+            "CA-COR-020",
+            "CA-COR-024"
+          ],
+          "field": "Minimum board strength",
+          "value": "BF-22 or stronger only, with virgin top liner, lab proof, and moisture (Cobb) of 35 gsm or less in 30 minutes for May to October transit.",
+          "citations": [
+            "RULE-SPEC-01",
+            "DOC-SOP-PKG-04",
+            "DOC-QA-LOG-26"
+          ]
+        },
+        {
+          "sku_ids": [
+            "CA-COR-021",
+            "CA-COR-022",
+            "CA-COR-023"
+          ],
+          "field": "Die-cutting capability",
+          "value": "Must be die-cut on the vendor's own flatbed die-cutter, with creasing within ±1 mm.",
+          "citations": [
+            "RULE-SPEC-02",
+            "DOC-SOP-PKG-04"
+          ]
+        },
+        {
+          "sku_ids": [
+            "CA-COR-001",
+            "CA-COR-002",
+            "CA-COR-003",
+            "CA-COR-004",
+            "CA-COR-005",
+            "CA-COR-006",
+            "CA-COR-007",
+            "CA-COR-008",
+            "CA-COR-009",
+            "CA-COR-010",
+            "CA-COR-011",
+            "CA-COR-012",
+            "CA-COR-013",
+            "CA-COR-014",
+            "CA-COR-015",
+            "CA-COR-016",
+            "CA-COR-017",
+            "CA-COR-018",
+            "CA-COR-019",
+            "CA-COR-020",
+            "CA-COR-021",
+            "CA-COR-022",
+            "CA-COR-023",
+            "CA-COR-024",
+            "CA-COR-025",
+            "CA-COR-026",
+            "CA-COR-027",
+            "CA-COR-028",
+            "CA-COR-029",
+            "CA-COR-030"
+          ],
+          "field": "Ink",
+          "value": "Food-grade water-based flexo ink on all items.",
+          "citations": [
+            "DOC-SOP-PKG-04",
+            "Q2"
+          ]
+        }
+      ],
+      "vendor_invites": [
+        {
+          "vendor_id": "VND-BENGAL",
+          "channel": "Email",
+          "reason": "Howrah, 18 km away, prefers email, and quoted last quarter."
+        },
+        {
+          "vendor_id": "VND-EASTERN",
+          "channel": "Email, after a WhatsApp or call nudge",
+          "reason": "Dankuni, 28 km away, prefers email, and did not reply last quarter, so nudge first."
+        },
+        {
+          "vendor_id": "VND-SURYA",
+          "channel": "Email, after a WhatsApp or call nudge",
+          "reason": "Jamshedpur, 230 km away, prefers email, and did not reply last quarter, so nudge first; expect a freight charge to be stated."
+        },
+        {
+          "vendor_id": "VND-GANESH",
+          "channel": "WhatsApp, with a follow-up call",
+          "reason": "Sankrail, close to Plant 2, has no email and was not invited last quarter; log all replies."
+        },
+        {
+          "vendor_id": "VND-HOOGHLY",
+          "channel": "Voice call and WhatsApp",
+          "reason": "Bandel, 65 km away, prefers calls and WhatsApp; log all replies."
+        }
+      ],
+      "edge_cases": [
+        {
+          "risk": "Mixed units such as per kg, per 100 pieces, per bundle of 25, or dollars per 1000.",
+          "handling": "Convert every quote to rupees per box using our fixed box weights and the fixed ₹86.40 rate, and have you confirm each converted price before award.",
+          "citations": [
+            "RULE-NORM-01",
+            "RULE-NORM-02",
+            "DEF-BOX-WEIGHT",
+            "DOC-FIN-POL-12",
+            "RULE-TRUST-01"
+          ]
+        },
+        {
+          "risk": "A vendor quotes \"freight extra\" or ex-godown.",
+          "handling": "Add our standard freight for the distance and any Plant 2 extra, mark it for your review, and never treat it as zero.",
+          "citations": [
+            "RULE-NORM-03",
+            "RULE-TRUST-01"
+          ]
+        },
+        {
+          "risk": "A vendor quotes only some items (partial coverage).",
+          "handling": "Compare item by item, and check that our recommended split keeps any one vendor at or under our 55% limit.",
+          "citations": [
+            "RULE-AWARD-01",
+            "DOC-FIN-POL-12",
+            "DEF-LANDED-COST"
+          ]
+        },
+        {
+          "risk": "One-time stereo or die fees hidden in footnotes.",
+          "handling": "Pull them into the price delivered to the plant by spreading them over each item's quarterly quantity.",
+          "citations": [
+            "RULE-NORM-05",
+            "DEF-LANDED-COST"
+          ]
+        },
+        {
+          "risk": "Rebates that apply only above a spend level.",
+          "handling": "Count the rebate only if that vendor's awarded spend reaches the level.",
+          "citations": [
+            "RULE-NORM-05",
+            "DEF-LANDED-COST"
+          ]
+        },
+        {
+          "risk": "A vendor quotes the old BF-18 board on Rusk or the Cake Slice master.",
+          "handling": "Reject it as a stronger board (BF-22) is required, unless you decide to override.",
+          "citations": [
+            "RULE-SPEC-01",
+            "RULE-TRUST-01",
+            "DOC-QA-LOG-26"
+          ]
+        },
+        {
+          "risk": "A vendor quotes die-cut trays without an in-house die-cutter.",
+          "handling": "Do not consider that vendor for the three Cake Slice trays.",
+          "citations": [
+            "RULE-SPEC-02",
+            "DOC-SOP-PKG-04"
+          ]
+        },
+        {
+          "risk": "A vendor replies \"same as last year\".",
+          "handling": "Use their last-quarter quote, or our last rate if they have none, and mark it for your review.",
+          "citations": [
+            "RULE-NORM-04",
+            "RULE-TRUST-01"
+          ]
+        },
+        {
+          "risk": "Vendor scores under 75 or fails a must-pass question.",
+          "handling": "They cannot get a main award without a waiver from the VP.",
+          "citations": [
+            "RULE-AWARD-02",
+            "DEF-QUALIFIED-VENDOR"
+          ]
+        },
+        {
+          "risk": "Prices that are far off last quarter or the middle of the field, or low confidence in a read.",
+          "handling": "Hold for your approve, override or waive before the award is locked.",
+          "citations": [
+            "RULE-TRUST-01"
+          ]
+        },
+        {
+          "risk": "This event is above ₹3.0 crore.",
+          "handling": "Prepare an award memo for the CFO or VP with rules, outputs and your overrides.",
+          "citations": [
+            "RULE-AWARD-03",
+            "DOC-FIN-POL-12"
+          ]
+        },
+        {
+          "risk": "Replies from Ganesh and Hooghly come by WhatsApp or call, with no written quote.",
+          "handling": "Log every reply and get a written price list on WhatsApp before it is used.",
+          "citations": [
+            "DOC-VND-DIR",
+            "RULE-TRUST-01"
+          ]
+        }
+      ]
+    }
+  },
+  "clarify_drafts": {
+    "VND-EASTERN": {
+      "channel": "email",
+      "subject": "RFX-CA-2027-Q1-COR: Clarification on specification for Rusk cartons (CA-COR-016 to 020)",
+      "message": "Dear Eastern Packwell Team,\n\nThank you for your quotation against RFX-CA-2027-Q1-COR (Q1 FY27 corrugated cartons, Company A East Hub).\n\nWhile reviewing your response, we noticed that the offered specification for the lines below appears to differ from the specification in our RFX. To evaluate your quote correctly, we request the following clarifications:\n\n1. Please confirm the exact specification you have quoted (ply/board construction, GSM, BF, flute type, and carton dimensions) for each of the following items, and state clearly where it differs from the RFX specification:\n - CA-COR-016 Butter Rusk 200g (20x200g Heavy MC)\n - CA-COR-017 Milk Rusk 200g (20x200g Heavy MC)\n - CA-COR-018 Premium Rusk 300g (16x300g Heavy MC)\n - CA-COR-019 Cake Rusk 150g (24x150g Heavy MC)\n - CA-COR-020 Sugar-Free Rusk 200g (20x200g Heavy MC)\n\n2. If your quoted specification differs from the RFX, please confirm whether you can supply strictly as per the RFX specification, and if so, provide a revised price per box for each line.\n\n3. Please confirm that your quoted rates are per box (as stated) and whether they are inclusive or exclusive of GST, freight and printing, for delivery to Company A East Hub.\n\nWe would appreciate your reply at the earliest so that we can complete our evaluation.\n\nThanking you,\n\nRegards,\nProcurement Team\nCompany A",
+      "asks": [
+        {
+          "sku_ids": [
+            "CA-COR-016",
+            "CA-COR-017",
+            "CA-COR-018",
+            "CA-COR-019",
+            "CA-COR-020"
+          ],
+          "question": "Confirm exact quoted specification (ply, GSM, BF, flute, dimensions) and where it differs from the RFX specification.",
+          "reason_flag": "SPEC_DEVIATION"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-016",
+            "CA-COR-017",
+            "CA-COR-018",
+            "CA-COR-019",
+            "CA-COR-020"
+          ],
+          "question": "If different, confirm ability to supply as per RFX specification and provide revised per-box price.",
+          "reason_flag": "SPEC_DEVIATION"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-016",
+            "CA-COR-017",
+            "CA-COR-018",
+            "CA-COR-019",
+            "CA-COR-020"
+          ],
+          "question": "Confirm rates are per box and whether inclusive/exclusive of GST, freight and printing, delivered to East Hub.",
+          "reason_flag": "SPEC_DEVIATION"
+        }
+      ],
+      "tone_note": "Formal, neutral and courteous; no price benchmarks or internal figures disclosed."
+    },
+    "VND-SURYA": {
+      "channel": "email",
+      "subject": "RFX-CA-2027-Q1-COR: Missing quotes for CA-COR-021, 022, 023 (Die-Cut Display Cartons)",
+      "message": "Dear Surya Kraft & Cartons Team,\n\nThank you for your response to RFX-CA-2027-Q1-COR (Q1 FY27 corrugated cartons, Company A East Hub).\n\nWhile reviewing your submission, we noticed that no quotation has been provided for the following three line items:\n\n- CA-COR-021: Fruit Cake Slice 40g Die-Cut Display\n- CA-COR-022: Choco Cake Slice 40g Die-Cut Display\n- CA-COR-023: Milk Cake Slice 40g Die-Cut Display\n\nKindly help us with the following:\n\n1. Please confirm whether the omission of these three lines was intentional (i.e., you are unable or unwilling to supply them) or an oversight.\n2. If you can supply them, please share your quoted unit price for each of CA-COR-021, CA-COR-022 and CA-COR-023, on the same basis (price terms, taxes, and delivery) as the rest of your quotation.\n3. If you cannot supply any of these lines, please let us know which ones, and the reason, so that we can record it accurately.\n\nWe would appreciate your reply at the earliest so that we can complete our evaluation on schedule.\n\nThank you for your support.\n\nWarm regards,\nProcurement Team\nCompany A, East Hub",
+      "asks": [
+        {
+          "sku_ids": [
+            "CA-COR-021",
+            "CA-COR-022",
+            "CA-COR-023"
+          ],
+          "question": "Was the omission of these lines intentional (unable to supply) or an oversight?",
+          "reason_flag": "MISSING_LINE"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-021",
+            "CA-COR-022",
+            "CA-COR-023"
+          ],
+          "question": "If you can supply, please share the quoted unit price for each line on the same basis (price terms, taxes, delivery) as the rest of your quotation.",
+          "reason_flag": "MISSING_LINE"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-021",
+            "CA-COR-022",
+            "CA-COR-023"
+          ],
+          "question": "If you cannot supply any line, please state which ones and the reason.",
+          "reason_flag": "MISSING_LINE"
+        }
+      ],
+      "tone_note": "Formal and courteous email. It treats the gap neutrally, as possibly an oversight, and doesn't mention other vendors, past prices or internal limits."
+    },
+    "VND-GANESH": {
+      "channel": "whatsapp",
+      "subject": null,
+      "message": "Namaste Shree Ganesh Box Works ji 🙏\n\nQ1 FY27 corrugated carton quote (RFX-CA-2027-Q1-COR, Company A East Hub) ke liye thanks. Kuch points confirm kar dijiye:\n\n1. Freight: Aapke sab rates (CA-COR-001 se 012) delivered to our East Hub hain, ya ex-factory Sankrail? Agar ex-factory hain, to freight per box alag se kitna lagega?\n\n2. Bundle rates: CA-COR-002 (₹486), CA-COR-007 (₹480) aur CA-COR-011 (₹464) bundle of 25 boxes ke hain? Please confirm kijiye. Per-box rate bhi bata dein.\n\n3. CA-COR-006 Marie 250g (24x250g MC), quote ₹13.90/box: Ye rate dobara confirm kar dijiye. Saath mein spec (ply, GSM, box size) RFX ke hisaab se same hai na?\n\nReply aaj ya kal tak mil jaye to badi meherbani. Dhanyavaad!",
+      "asks": [
+        {
+          "sku_ids": [
+            "CA-COR-001",
+            "CA-COR-002",
+            "CA-COR-003",
+            "CA-COR-004",
+            "CA-COR-005",
+            "CA-COR-006",
+            "CA-COR-007",
+            "CA-COR-008",
+            "CA-COR-009",
+            "CA-COR-010",
+            "CA-COR-011",
+            "CA-COR-012"
+          ],
+          "question": "Are the quoted rates delivered to the East Hub or ex-factory Sankrail? If ex-factory, what is the freight per box?",
+          "reason_flag": "INFERRED_FREIGHT"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-002",
+            "CA-COR-007",
+            "CA-COR-011"
+          ],
+          "question": "Confirm the bundle is 25 boxes, and give the per-box rate.",
+          "reason_flag": "BUNDLE_CONVERSION"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-006"
+          ],
+          "question": "Re-confirm the ₹13.90/box rate and confirm the spec (ply, GSM, box size) matches the RFX.",
+          "reason_flag": "LOW_CONFIDENCE, PRICE_OUTLIER_VS_Q4, PRICE_OUTLIER_VS_PEER_MEDIAN"
+        }
+      ],
+      "tone_note": "Friendly, polite Hinglish with light formality (ji, dhanyavaad). Short, numbered asks. No reference to other vendors, past prices or our own working numbers."
+    },
+    "VND-HOOGHLY": {
+      "channel": "call_script",
+      "subject": null,
+      "message": "Call script – Hooghly Packaging Co., RFX-CA-2027-Q1-COR (Q1 FY27 corrugated cartons, Company A East Hub)\n\nOpening\n- Namaste, this is [Name] from Company A procurement. Thank you for quoting on the Q1 FY27 corrugated carton RFQ for the East Hub. I need to clarify one point on your quote, about 2 minutes.\n\nContext\n- Your quote gives rates per kg: Rs.38 per kg on 9 items and Rs.42 per kg on 3 items.\n- Your quote doesn't say clearly whether freight to our East Hub is included. I want to confirm that so we compare on the right basis.\n\nAsk and confirm\n- Is the per-kg rate delivered to our East Hub, with freight and unloading included? Or is it ex-works Bandel, with freight charged extra?\n- If freight is extra, how is it charged: per kg, per trip or per truck, or a percentage? What is the amount, and what minimum load does it assume?\n- Is it the same for all 12 items, or does it differ for any?\n- Rs.38 per kg applies to the 200g, 400g, 250g and 300g cartons: CA-COR-001, 002, 003, 004, 006, 007, 008, 009 and 011.\n- Rs.42 per kg applies to the Rs.10 and Rs.5 pouch and value-pack cartons: CA-COR-005, 010 and 012.\n- Please confirm both rates are correct for those items.\n- Are GST and any other charges (loading, pallets, etc.) extra? What GST rate applies?\n\nClose\n- Please send this confirmation in writing by email or WhatsApp today or tomorrow, with the freight terms stated clearly against the quote.\n- Repeat back what the vendor says: delivered or ex-works, freight amount if extra, and GST/other charges.\n- Thank them and confirm the next step: we'll update the comparison once we get their written confirmation.",
+      "asks": [
+        {
+          "sku_ids": [
+            "CA-COR-001",
+            "CA-COR-002",
+            "CA-COR-003",
+            "CA-COR-004",
+            "CA-COR-005",
+            "CA-COR-006",
+            "CA-COR-007",
+            "CA-COR-008",
+            "CA-COR-009",
+            "CA-COR-010",
+            "CA-COR-011",
+            "CA-COR-012"
+          ],
+          "question": "Is the quoted per-kg rate delivered to Company A East Hub (freight and unloading included), or ex-works Bandel with freight extra?",
+          "reason_flag": "INFERRED_FREIGHT"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-001",
+            "CA-COR-002",
+            "CA-COR-003",
+            "CA-COR-004",
+            "CA-COR-005",
+            "CA-COR-006",
+            "CA-COR-007",
+            "CA-COR-008",
+            "CA-COR-009",
+            "CA-COR-010",
+            "CA-COR-011",
+            "CA-COR-012"
+          ],
+          "question": "If freight is extra, what is the amount and basis (per kg, per trip/truck, or %), and does it differ by item? Please also confirm GST rate and any other extra charges.",
+          "reason_flag": "INFERRED_FREIGHT"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-001",
+            "CA-COR-002",
+            "CA-COR-003",
+            "CA-COR-004",
+            "CA-COR-006",
+            "CA-COR-007",
+            "CA-COR-008",
+            "CA-COR-009",
+            "CA-COR-011"
+          ],
+          "question": "Please confirm the quoted rate of Rs.38 per kg for these items.",
+          "reason_flag": "INFERRED_FREIGHT"
+        },
+        {
+          "sku_ids": [
+            "CA-COR-005",
+            "CA-COR-010",
+            "CA-COR-012"
+          ],
+          "question": "Please confirm the quoted rate of Rs.42 per kg for these items.",
+          "reason_flag": "INFERRED_FREIGHT"
+        }
+      ],
+      "tone_note": "Polite, professional, and brief. Frame the call as routine clarification on freight terms. Don't mention our normalized prices, other vendors' quotes, or internal limits."
+    }
+  },
+  "accuracy": [
+    {
+      "vendor_id": "VND-BENGAL",
+      "short_name": "Bengal",
+      "exact": 30,
+      "total": 30,
+      "caught_misreads": [],
+      "uncaught_misreads": []
+    },
+    {
+      "vendor_id": "VND-EASTERN",
+      "short_name": "Eastern",
+      "exact": 30,
+      "total": 30,
+      "caught_misreads": [],
+      "uncaught_misreads": []
+    },
+    {
+      "vendor_id": "VND-SURYA",
+      "short_name": "Surya",
+      "exact": 30,
+      "total": 30,
+      "caught_misreads": [],
+      "uncaught_misreads": []
+    },
+    {
+      "vendor_id": "VND-GANESH",
+      "short_name": "Ganesh",
+      "exact": 29,
+      "total": 30,
+      "caught_misreads": [
+        "CA-COR-006: read 13.9 per_box (conf 0.45) · file says 17.9 per_box"
+      ],
+      "uncaught_misreads": []
+    },
+    {
+      "vendor_id": "VND-HOOGHLY",
+      "short_name": "Hooghly",
+      "exact": 30,
+      "total": 30,
+      "caught_misreads": [],
+      "uncaught_misreads": []
+    }
+  ],
+  "analyst": [
+    {
+      "question": "What if each item goes to the cheapest vendor that passed our quality check?",
+      "ok": true,
+      "sql": "SELECT v.vendor_name, v.short_name, ROUND(s.spend_inr,2) AS vendor_spend_inr, ROUND(s.share_pct,2) AS share_pct, (SELECT COUNT(*) FROM award_allocations a WHERE a.scenario_key='uncapped_l1_qualified' AND a.vendor_id=s.vendor_id) AS items_won, ROUND(sc.gross_total_inr,2) AS gross_total_inr, ROUND(sc.rebate_inr,2) AS rebate_inr, ROUND(sc.net_total_inr,2) AS net_total_inr, ROUND(sc.savings_vs_q4_inr,2) AS savings_vs_q4_inr, ROUND(sc.savings_vs_q4_pct,2) AS savings_vs_q4_pct, sc.unreviewed_lines FROM award_vendor_shares s JOIN vendors v ON v.vendor_id=s.vendor_id JOIN award_scenarios sc ON sc.scenario_key=s.scenario_key WHERE s.scenario_key='uncapped_l1_qualified' ORDER BY s.share_pct DESC",
+      "approach": "Reads the precomputed uncapped lowest-price qualified-vendor scenario, giving each vendor's spend, share and items won, plus scenario totals and savings vs Q4.",
+      "chart": {
+        "label_col": "vendor_name",
+        "value_cols": [
+          "share_pct"
+        ],
+        "title": "Share of spend if every item goes to the cheapest qualified vendor"
+      },
+      "columns": [
+        "vendor_name",
+        "short_name",
+        "vendor_spend_inr",
+        "share_pct",
+        "items_won",
+        "gross_total_inr",
+        "rebate_inr",
+        "net_total_inr",
+        "savings_vs_q4_inr",
+        "savings_vs_q4_pct",
+        "unreviewed_lines"
+      ],
+      "rows": [
+        [
+          "Eastern Packwell Industries",
+          "Eastern",
+          24986610,
+          61.38,
+          18,
+          40709330,
+          874531.35,
+          39834798.65,
+          2545201.35,
+          6.01,
+          6
+        ],
+        [
+          "Hooghly Packaging Co.",
+          "Hooghly",
+          9810960,
+          24.1,
+          6,
+          40709330,
+          874531.35,
+          39834798.65,
+          2545201.35,
+          6.01,
+          6
+        ],
+        [
+          "Bengal Corrugators Pvt. Ltd.",
+          "Bengal",
+          5104100,
+          12.54,
+          5,
+          40709330,
+          874531.35,
+          39834798.65,
+          2545201.35,
+          6.01,
+          6
+        ],
+        [
+          "Surya Kraft & Cartons",
+          "Surya",
+          807660,
+          1.98,
+          1,
+          40709330,
+          874531.35,
+          39834798.65,
+          2545201.35,
+          6.01,
+          6
+        ]
+      ],
+      "exec_ms": 1.08,
+      "repaired": false,
+      "synthesis": {
+        "headline": "Cheapest-vendor-per-item saves ₹25.45 lakh, but Eastern gets 61.38%, breaking our 55% limit per vendor.",
+        "answer": "If each item goes to the cheapest quality-cleared vendor, the total is ₹3.98 crore after rebates. That is 6.01% below last quarter. But Eastern wins 18 items and 61.38% of spend, above our 55% limit. Six lines are still unreviewed.",
+        "key_figures": [
+          {
+            "label": "Eastern's share",
+            "value": "61.38%",
+            "from_column": "share_pct"
+          },
+          {
+            "label": "Total after rebate",
+            "value": "₹3.98 crore",
+            "from_column": "net_total_inr"
+          },
+          {
+            "label": "Saving vs last quarter",
+            "value": "₹25.45 lakh",
+            "from_column": "savings_vs_q4_inr"
+          },
+          {
+            "label": "Lines not yet reviewed",
+            "value": "6",
+            "from_column": "unreviewed_lines"
+          }
+        ],
+        "why": "This plan is cheapest but cannot be awarded as it stands, because one vendor holds too much of our spend. The award needs a split that keeps every vendor at 55% or less.",
+        "citations": [
+          "RULE-AWARD-01",
+          "DOC-FIN-POL-12",
+          "RULE-AWARD-03",
+          "RULE-TRUST-01",
+          "DEF-QUALIFIED-VENDOR"
+        ],
+        "caveats": [
+          "Six lines still need a buyer decision before the award is locked.",
+          "No buyer overrides have been made so far.",
+          "The award is above ₹3.0 crore, so it needs a CFO/VP award memo."
+        ]
+      },
+      "model": "sonnet",
+      "at": "2026-12-23T18:55:41.120Z"
+    },
+    {
+      "question": "What does our 55% limit per vendor cost us, and what do we still save against last quarter?",
+      "ok": true,
+      "sql": "SELECT s.scenario_key, s.label, s.gross_total_inr, s.rebate_inr, s.net_total_inr, s.savings_vs_q4_inr, s.savings_vs_q4_pct,\n (SELECT net_total_inr FROM award_scenarios WHERE scenario_key='capped_55_l1_qualified') - (SELECT net_total_inr FROM award_scenarios WHERE scenario_key='uncapped_l1_qualified') AS cap_cost_inr,\n (SELECT savings_vs_q4_inr FROM award_scenarios WHERE scenario_key='uncapped_l1_qualified') - (SELECT savings_vs_q4_inr FROM award_scenarios WHERE scenario_key='capped_55_l1_qualified') AS cap_savings_given_up_inr\nFROM award_scenarios s\nWHERE s.scenario_key IN ('uncapped_l1_qualified','capped_55_l1_qualified')",
+      "approach": "Compares the capped 55% and uncapped L1 scenarios, giving the net cost of the cap and the remaining savings versus Q4.",
+      "chart": {
+        "label_col": "label",
+        "value_cols": [
+          "net_total_inr"
+        ],
+        "title": "Net total: capped vs uncapped award"
+      },
+      "columns": [
+        "scenario_key",
+        "label",
+        "gross_total_inr",
+        "rebate_inr",
+        "net_total_inr",
+        "savings_vs_q4_inr",
+        "savings_vs_q4_pct",
+        "cap_cost_inr",
+        "cap_savings_given_up_inr"
+      ],
+      "rows": [
+        [
+          "capped_55_l1_qualified",
+          "Cheapest qualified per line, ≤ 55% per vendor",
+          40759700,
+          758702.35,
+          40000997.65,
+          2379002.35,
+          5.61,
+          166199,
+          166199
+        ],
+        [
+          "uncapped_l1_qualified",
+          "Cheapest qualified per line (uncapped)",
+          40709330,
+          874531.35,
+          39834798.65,
+          2545201.35,
+          6.01,
+          166199,
+          166199
+        ]
+      ],
+      "exec_ms": 1.2,
+      "repaired": false,
+      "synthesis": {
+        "headline": "Our 55% limit per vendor costs about ₹1.66 lakh, and we still save ₹23.79 lakh against last quarter.",
+        "answer": "With the limit, the plan costs ₹4.00 crore, which is 5.61% below last quarter. Without it, the cheapest plan would cost ₹3.98 crore and save ₹25.45 lakh (6.01%). So the limit gives up ₹1.66 lakh of savings. Our recommended split stays inside the limit.",
+        "key_figures": [
+          {
+            "label": "Cost of the limit",
+            "value": "₹1.66 lakh",
+            "from_column": "cap_cost_inr"
+          },
+          {
+            "label": "Saving with limit",
+            "value": "₹23.79 lakh",
+            "from_column": "savings_vs_q4_inr"
+          },
+          {
+            "label": "Saving without limit",
+            "value": "₹25.45 lakh",
+            "from_column": "savings_vs_q4_inr"
+          },
+          {
+            "label": "Saving with limit (%)",
+            "value": "5.61%",
+            "from_column": "savings_vs_q4_pct"
+          }
+        ],
+        "why": "The limit protects us from relying too much on one vendor, and it costs under half a percent of spend. The award is above ₹3 crore, so it needs a sign-off memo from the CFO or VP Procurement.",
+        "citations": [
+          "RULE-AWARD-01",
+          "DOC-FIN-POL-12",
+          "RULE-AWARD-03",
+          "DOC-PO-Q4FY26"
+        ],
+        "caveats": [
+          "No buyer overrides have been recorded so far.",
+          "Both plans include volume rebates, which only count if each vendor's awarded spend reaches its threshold.",
+          "The uncapped plan is for comparison only, because it breaks our 55% limit per vendor."
+        ]
+      },
+      "model": "sonnet",
+      "at": "2026-12-23T18:55:39.969Z"
+    },
+    {
+      "question": "Why did Eastern Packwell look cheapest at first, and what changed once we compared like for like?",
+      "ok": true,
+      "sql": "SELECT v.vendor_name, v.short_name, vt.first_look_total_inr, vt.items_quoted, ROUND(COALESCE(f.freight_fees,0),2) AS freight_and_fees_inr, vt.all_30_items_total_inr, vt.skipped_items, vt.weaker_board_items, vt.price_rank, v.qualification_status, v.knockout_failed, v.quality_score FROM vendors v JOIN vendor_totals vt ON vt.vendor_id=v.vendor_id LEFT JOIN (SELECT q.vendor_id, SUM((q.effective_landed_inr - q.base_inr_per_box)*s.quarterly_qty) AS freight_fees FROM quote_lines q JOIN skus s ON s.sku_id=q.sku_id WHERE q.is_quoted=1 AND q.base_inr_per_box IS NOT NULL GROUP BY q.vendor_id) f ON f.vendor_id=v.vendor_id ORDER BY vt.first_look_total_inr",
+      "approach": "Shows every vendor's first-look total, freight/fees, and all-30-items total with skipped and weaker-board counts and price rank, so Eastern Packwell's lead can be judged as shrunk, held or lost.",
+      "chart": {
+        "label_col": "vendor_name",
+        "value_cols": [
+          "first_look_total_inr",
+          "all_30_items_total_inr"
+        ],
+        "title": "First-look total vs all 30 items total by vendor (INR)"
+      },
+      "columns": [
+        "vendor_name",
+        "short_name",
+        "first_look_total_inr",
+        "items_quoted",
+        "freight_and_fees_inr",
+        "all_30_items_total_inr",
+        "skipped_items",
+        "weaker_board_items",
+        "price_rank",
+        "qualification_status",
+        "knockout_failed",
+        "quality_score"
+      ],
+      "rows": [
+        [
+          "Shree Ganesh Box Works",
+          "Ganesh",
+          32027060,
+          23,
+          1404900,
+          41559260,
+          7,
+          0,
+          5,
+          "FAIL",
+          1,
+          15
+        ],
+        [
+          "Surya Kraft & Cartons",
+          "Surya",
+          38650320,
+          27,
+          0,
+          42400230,
+          3,
+          0,
+          3,
+          "PASS",
+          0,
+          85
+        ],
+        [
+          "Eastern Packwell Industries",
+          "Eastern",
+          39604240,
+          30,
+          610440,
+          41012540,
+          0,
+          5,
+          1,
+          "PASS",
+          0,
+          80
+        ],
+        [
+          "Hooghly Packaging Co.",
+          "Hooghly",
+          40084520,
+          30,
+          3049200,
+          43133720,
+          0,
+          0,
+          4,
+          "PASS",
+          0,
+          85
+        ],
+        [
+          "Bengal Corrugators Pvt. Ltd.",
+          "Bengal",
+          42066900,
+          30,
+          0,
+          42066900,
+          0,
+          0,
+          2,
+          "PASS",
+          0,
+          100
+        ]
+      ],
+      "exec_ms": 1.53,
+      "repaired": false,
+      "synthesis": {
+        "headline": "Eastern is still cheapest at ₹4.10 crore, but five items use a weaker board than allowed.",
+        "answer": "Ganesh and Surya showed lower first totals because they left items out (7 and 3). Eastern's ₹3.96 crore covered all 30 items. Once freight and fees are added, Eastern is ₹4.10 crore, still below Bengal at ₹4.21 crore. Ganesh also failed a must-pass check.",
+        "key_figures": [
+          {
+            "label": "Eastern first look",
+            "value": "₹3.96 crore",
+            "from_column": "first_look_total_inr"
+          },
+          {
+            "label": "Eastern, all 30 items",
+            "value": "₹4.10 crore",
+            "from_column": "all_30_items_total_inr"
+          },
+          {
+            "label": "Eastern freight and fees",
+            "value": "₹6.10 lakh",
+            "from_column": "freight_and_fees_inr"
+          },
+          {
+            "label": "Items on weaker board",
+            "value": "5",
+            "from_column": "weaker_board_items"
+          }
+        ],
+        "why": "Eastern's low price is only safe if the weaker board is fixed or you approve it. Last quarter, weaker boards on Rusk cartons had more crush damage in monsoon shipments to Assam and Bihar.",
+        "citations": [
+          "RULE-SPEC-01",
+          "RULE-TRUST-01",
+          "RULE-AWARD-02",
+          "RULE-NORM-03",
+          "DEF-LANDED-COST",
+          "DOC-SOP-PKG-04",
+          "DOC-QA-LOG-26"
+        ],
+        "caveats": [
+          "Eastern's five weaker-board items need your approve, override or waive before award.",
+          "No buyer overrides have been made so far.",
+          "The rows don't show why Eastern's total rose beyond freight and fees."
+        ]
+      },
+      "model": "sonnet",
+      "at": "2026-12-23T18:55:41.707Z"
+    },
+    {
+      "question": "Which prices are we still not sure about?",
+      "ok": true,
+      "sql": "SELECT s.product_name, v.vendor_name, q.status, q.flag_reason, ROUND(q.effective_landed_inr,2) AS landed_inr_per_box, ROUND(q.quarterly_spend_inr,2) AS quarterly_spend_inr, q.confidence, q.alternative_readings, COUNT(*) OVER () AS total_open_lines, SUM(CASE WHEN s.q4_spec_bf < s.required_bf THEN 1 ELSE 0 END) OVER () AS spec_upgrade_open_lines, SUM(CASE WHEN s.q4_spec_bf >= s.required_bf THEN 1 ELSE 0 END) OVER () AS like_for_like_open_lines FROM quote_lines q JOIN skus s ON s.sku_id=q.sku_id JOIN vendors v ON v.vendor_id=q.vendor_id WHERE q.status IN ('PENDING_REVIEW','SPEC_DEVIATION','HISTORICAL_FALLBACK','MISSING_LINE') ORDER BY q.status, s.product_name, v.vendor_name",
+      "approach": "Lists every open/unreviewed quote line (pending review, spec deviation, historical fallback, missing) with reasons, confidence and alternate readings, plus counts split by like-for-like vs spec-upgrade.",
+      "chart": null,
+      "columns": [
+        "product_name",
+        "vendor_name",
+        "status",
+        "flag_reason",
+        "landed_inr_per_box",
+        "quarterly_spend_inr",
+        "confidence",
+        "alternative_readings",
+        "total_open_lines",
+        "spec_upgrade_open_lines",
+        "like_for_like_open_lines"
+      ],
+      "rows": [
+        [
+          "Choco Cake Slice 40g Die-Cut Display",
+          "Hooghly Packaging Co.",
+          "HISTORICAL_FALLBACK",
+          "HISTORICAL_FALLBACK",
+          14.09,
+          1479450,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Fruit Cake Slice 40g Die-Cut Display",
+          "Hooghly Packaging Co.",
+          "HISTORICAL_FALLBACK",
+          "HISTORICAL_FALLBACK",
+          13.9,
+          1320500,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Cake Slice 40g Die-Cut Display",
+          "Hooghly Packaging Co.",
+          "HISTORICAL_FALLBACK",
+          "HISTORICAL_FALLBACK",
+          13.97,
+          949960,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Butter Cookies 200g (18x200g MC)",
+          "Shree Ganesh Box Works",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Choco Cake Slice 40g Die-Cut Display",
+          "Shree Ganesh Box Works",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Choco Cake Slice 40g Die-Cut Display",
+          "Surya Kraft & Cartons",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.98,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Choco Wafers 120g (36x120g MC)",
+          "Shree Ganesh Box Works",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Export High-ECT 7-Ply Container Carton",
+          "Shree Ganesh Box Works",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Fruit Cake Slice 40g Die-Cut Display",
+          "Shree Ganesh Box Works",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Fruit Cake Slice 40g Die-Cut Display",
+          "Surya Kraft & Cartons",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.98,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Cake Slice 40g Die-Cut Display",
+          "Shree Ganesh Box Works",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Cake Slice 40g Die-Cut Display",
+          "Surya Kraft & Cartons",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.98,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Savoury Bhujia 200g (30x200g MC)",
+          "Shree Ganesh Box Works",
+          "MISSING_LINE",
+          "MISSING_LINE",
+          null,
+          null,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "5-Ply Inner Corrugated Partition Pad Set",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "PRICE_OUTLIER_VS_Q4,PRICE_OUTLIER_VS_PEER_MEDIAN,INFERRED_FREIGHT",
+          7.68,
+          1228800,
+          0.85,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "5-Ply Inner Corrugated Partition Pad Set",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "PRICE_OUTLIER_VS_PEER_MEDIAN,INFERRED_FREIGHT",
+          6.84,
+          1094400,
+          0.85,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Butter Cookies 200g (18x200g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "FX_CONVERSION,INFERRED_FREIGHT",
+          28.76,
+          1035360,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Butter Rusk 200g (20x200g Heavy MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          32.88,
+          2794800,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Butter Rusk 200g (20x200g Heavy MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          31.24,
+          2655400,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cake Rusk 150g (24x150g Heavy MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          30.36,
+          1214400,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cake Rusk 150g (24x150g Heavy MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          29.54,
+          1181600,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cake Slice Master Shipper (12x Display)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "LOW_CONFIDENCE,INFERRED_FREIGHT",
+          37.92,
+          1213440,
+          0.6,
+          "[37.8]",
+          68,
+          17,
+          51
+        ],
+        [
+          "Cake Slice Master Shipper (12x Display)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          37.52,
+          1200640,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Choco Wafers 120g (36x120g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "FX_CONVERSION,INFERRED_FREIGHT",
+          27.55,
+          1102000,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Cracker 200g (24x200g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.76,
+          1953600,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Cracker 200g (24x200g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.19,
+          1890900,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Cracker 400g Family (16x400g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          21.18,
+          1440240,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Cracker 400g Family (16x400g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "BUNDLE_CONVERSION,INFERRED_FREIGHT",
+          20.34,
+          1383120,
+          0.92,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Cracker Rs.10 Pouch (120x45g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          27.42,
+          2604900,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Cracker Rs.10 Pouch (120x45g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          26.14,
+          2483300,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Roll 50g (48x50g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          28.26,
+          1356480,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cream Roll 50g (48x50g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          26.64,
+          1278720,
+          0.9,
+          "[26.14]",
+          68,
+          17,
+          51
+        ],
+        [
+          "Digestive 250g (24x250g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          19.28,
+          809760,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Digestive 250g (24x250g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          19.68,
+          826560,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Export High-ECT 7-Ply Container Carton",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "FX_CONVERSION,INFERRED_FREIGHT",
+          54.07,
+          1189540,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Ginger Cookie 250g (24x250g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          19.28,
+          1503840,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Ginger Cookie 250g (24x250g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "BUNDLE_CONVERSION,INFERRED_FREIGHT",
+          19.46,
+          1517880,
+          0.92,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Ginger Cookie Rs.10 (120x50g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          26.58,
+          1701120,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Ginger Cookie Rs.10 (120x50g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          24.64,
+          1576960,
+          0.9,
+          "[24.14]",
+          68,
+          17,
+          51
+        ],
+        [
+          "Herbs Cracker 200g (24x200g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.76,
+          1030080,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Herbs Cracker 200g (24x200g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.61,
+          1021380,
+          0.9,
+          "[17.11]",
+          68,
+          17,
+          51
+        ],
+        [
+          "Marie 250g (24x250g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          18.9,
+          2268000,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Marie 250g (24x250g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "LOW_CONFIDENCE,PRICE_OUTLIER_VS_Q4,PRICE_OUTLIER_VS_PEER_MEDIAN,INFERRED_FREIGHT",
+          14.8,
+          1776000,
+          0.45,
+          "[15.9,18.9,17.9,13.9]",
+          68,
+          17,
+          51
+        ],
+        [
+          "Marie 300g Economy (20x300g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          20.04,
+          1643280,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Marie 300g Economy (20x300g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "BUNDLE_CONVERSION,INFERRED_FREIGHT",
+          20.1,
+          1648200,
+          0.92,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Biscuit Rs.5 Value (144x35g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          25.74,
+          2265120,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Biscuit Rs.5 Value (144x35g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          25.05,
+          2204400,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Rusk 200g (20x200g Heavy MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          32.88,
+          2367360,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Rusk 200g (20x200g Heavy MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          31.56,
+          2272320,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Premium Rusk 300g (16x300g Heavy MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          35.4,
+          1911600,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Premium Rusk 300g (16x300g Heavy MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "LOW_CONFIDENCE,INFERRED_FREIGHT",
+          34.3,
+          1852200,
+          0.5,
+          "[23.4,38.4,33.4,35.4]",
+          68,
+          17,
+          51
+        ],
+        [
+          "Saunf Cracker 180g (24x180g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          18.14,
+          689320,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Saunf Cracker 180g (24x180g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.96,
+          682480,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Savoury Bhujia 200g (30x200g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "FX_CONVERSION,INFERRED_FREIGHT",
+          29.97,
+          1048950,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Spiced Cracker 200g (24x200g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.38,
+          782100,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Spiced Cracker 200g (24x200g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.22,
+          774900,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sugar-Free Marie 200g (24x200g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          17.38,
+          625680,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sugar-Free Marie 200g (24x200g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          18.26,
+          657360,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sugar-Free Rusk 200g (20x200g Heavy MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          32.04,
+          897120,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sugar-Free Rusk 200g (20x200g Heavy MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          31.28,
+          875840,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sweet & Salty Cracker 180g (24x180g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          18.14,
+          1269800,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sweet & Salty Cracker 180g (24x180g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "BUNDLE_CONVERSION,INFERRED_FREIGHT",
+          17.62,
+          1233400,
+          0.92,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sweet & Salty Family 700g (12x700g MC)",
+          "Hooghly Packaging Co.",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          29.94,
+          1437120,
+          0.9,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sweet & Salty Family 700g (12x700g MC)",
+          "Shree Ganesh Box Works",
+          "PENDING_REVIEW",
+          "INFERRED_FREIGHT",
+          28,
+          1344000,
+          0.88,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Butter Rusk 200g (20x200g Heavy MC)",
+          "Eastern Packwell Industries",
+          "SPEC_DEVIATION",
+          "SPEC_DEVIATION",
+          30.29,
+          2574650,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Cake Rusk 150g (24x150g Heavy MC)",
+          "Eastern Packwell Industries",
+          "SPEC_DEVIATION",
+          "SPEC_DEVIATION",
+          29.17,
+          1166800,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Milk Rusk 200g (20x200g Heavy MC)",
+          "Eastern Packwell Industries",
+          "SPEC_DEVIATION",
+          "SPEC_DEVIATION",
+          30.57,
+          2201040,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Premium Rusk 300g (16x300g Heavy MC)",
+          "Eastern Packwell Industries",
+          "SPEC_DEVIATION",
+          "SPEC_DEVIATION",
+          33.95,
+          1833300,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ],
+        [
+          "Sugar-Free Rusk 200g (20x200g Heavy MC)",
+          "Eastern Packwell Industries",
+          "SPEC_DEVIATION",
+          "SPEC_DEVIATION",
+          30.25,
+          847000,
+          0.95,
+          null,
+          68,
+          17,
+          51
+        ]
+      ],
+      "exec_ms": 2.93,
+      "repaired": false,
+      "synthesis": {
+        "headline": "68 price lines are still open, and none has been reviewed or overridden yet.",
+        "answer": "Most open lines are open because freight was a guess for vendors who quoted ex-godown. Eastern's Rusk quotes use the older, weaker board. Two Ganesh quotes are very shaky: Marie 250g (₹14.80 a box) and Premium Rusk 300g (₹34.30). Some vendors sent no quote for certain items.",
+        "key_figures": [
+          {
+            "label": "Open price lines",
+            "value": "68",
+            "from_column": "total_open_lines"
+          },
+          {
+            "label": "Need stronger board",
+            "value": "17",
+            "from_column": "spec_upgrade_open_lines"
+          },
+          {
+            "label": "Buyer overrides so far",
+            "value": "0",
+            "from_column": "BUYER OVERRIDES SO FAR"
+          },
+          {
+            "label": "Marie 250g Ganesh confidence",
+            "value": "0.45 of 1",
+            "from_column": "confidence"
+          }
+        ],
+        "why": "We can't lock the award until a buyer approves, overrides or waives each open line. Shaky prices could make a vendor look cheaper than it really is.",
+        "citations": [
+          "RULE-TRUST-01",
+          "RULE-NORM-03",
+          "RULE-NORM-04",
+          "RULE-SPEC-01",
+          "DOC-QA-LOG-26",
+          "RULE-AWARD-03"
+        ],
+        "caveats": [
+          "Hooghly's three Cake Slice display lines reuse last quarter's price.",
+          "Ganesh Marie 250g readings range from ₹13.90 to ₹18.90 a box.",
+          "Premium Rusk 300g from Ganesh could be anywhere from ₹23.40 to ₹38.40 a box."
+        ]
+      },
+      "model": "sonnet",
+      "at": "2026-12-23T18:55:41.478Z"
+    },
+    {
+      "question": "What happens to the recommended split if the dollar goes to ₹90 and prices quoted per kilo rise 8%?",
+      "ok": true,
+      "sql": "WITH x AS (\nSELECT a.vendor_id, a.spend_inr AS old_spend,\n a.spend_inr + s.quarterly_qty * CASE WHEN q.raw_uom='usd_per_1000' THEN q.raw_quoted_value/1000.0*(90-86.4) WHEN q.raw_uom='per_kg' THEN q.base_inr_per_box*0.08 ELSE 0 END AS new_spend,\n CASE WHEN q.raw_uom IN ('usd_per_1000','per_kg') THEN 1 ELSE 0 END AS hit\nFROM award_allocations a\nJOIN quote_lines q ON q.sku_id=a.sku_id AND q.vendor_id=a.vendor_id\nJOIN skus s ON s.sku_id=a.sku_id\nWHERE a.scenario_key='capped_55_l1_qualified')\nSELECT v.vendor_name, v.short_name, SUM(hit) AS lines_affected,\n ROUND(SUM(old_spend),2) AS spend_before_inr,\n ROUND(100.0*SUM(old_spend)/SUM(SUM(old_spend)) OVER (),2) AS share_before_pct,\n ROUND(SUM(new_spend),2) AS spend_after_inr,\n ROUND(100.0*SUM(new_spend)/SUM(SUM(new_spend)) OVER (),2) AS share_after_pct,\n ROUND(SUM(new_spend)-SUM(old_spend),2) AS change_inr,\n ROUND(SUM(SUM(old_spend)) OVER (),2) AS total_before_inr,\n ROUND(SUM(SUM(new_spend)) OVER (),2) AS total_after_inr,\n ROUND(SUM(SUM(new_spend)) OVER () - SUM(SUM(old_spend)) OVER (),2) AS total_change_inr\nFROM x JOIN vendors v ON v.vendor_id=x.vendor_id\nGROUP BY v.vendor_id\nORDER BY spend_after_inr DESC",
+      "approach": "Keeps the recommended capped 55% allocation, reprices only USD lines (at ₹90) and per-kg lines (+8%) on base price, and shows each vendor's spend and share before and after.",
+      "chart": {
+        "label_col": "vendor_name",
+        "value_cols": [
+          "spend_before_inr",
+          "spend_after_inr"
+        ],
+        "title": "Recommended split spend by vendor: before vs after price shock"
+      },
+      "columns": [
+        "vendor_name",
+        "short_name",
+        "lines_affected",
+        "spend_before_inr",
+        "share_before_pct",
+        "spend_after_inr",
+        "share_after_pct",
+        "change_inr",
+        "total_before_inr",
+        "total_after_inr",
+        "total_change_inr"
+      ],
+      "rows": [
+        [
+          "Eastern Packwell Industries",
+          "Eastern",
+          0,
+          21677210,
+          53.18,
+          21677210,
+          52.24,
+          0,
+          40759700,
+          41499216.8,
+          739516.8
+        ],
+        [
+          "Hooghly Packaging Co.",
+          "Hooghly",
+          6,
+          9810960,
+          24.07,
+          10550476.8,
+          25.42,
+          739516.8,
+          40759700,
+          41499216.8,
+          739516.8
+        ],
+        [
+          "Bengal Corrugators Pvt. Ltd.",
+          "Bengal",
+          0,
+          8463870,
+          20.77,
+          8463870,
+          20.4,
+          0,
+          40759700,
+          41499216.8,
+          739516.8
+        ],
+        [
+          "Surya Kraft & Cartons",
+          "Surya",
+          0,
+          807660,
+          1.98,
+          807660,
+          1.95,
+          0,
+          40759700,
+          41499216.8,
+          739516.8
+        ]
+      ],
+      "exec_ms": 0.92,
+      "repaired": false,
+      "synthesis": {
+        "headline": "The split holds: Eastern stays under our 55% limit per vendor, and total cost rises about ₹7.40 lakh.",
+        "answer": "Only Hooghly is hit, on 6 lines. Its spend goes from ₹98.11 lakh to ₹105.50 lakh. Eastern's share falls from 53.18% to 52.24%. Total spend rises from ₹4.08 crore to ₹4.15 crore. Bengal and Surya do not change.",
+        "key_figures": [
+          {
+            "label": "Total cost rise",
+            "value": "₹7.40 lakh",
+            "from_column": "total_change_inr"
+          },
+          {
+            "label": "Eastern share after",
+            "value": "52.24%",
+            "from_column": "share_after_pct"
+          },
+          {
+            "label": "Hooghly share after",
+            "value": "25.42%",
+            "from_column": "share_after_pct"
+          },
+          {
+            "label": "Hooghly lines hit",
+            "value": "6",
+            "from_column": "lines_affected"
+          }
+        ],
+        "why": "No vendor goes over our 55% limit, so the split does not need to change. The extra cost lands only on Hooghly, so the award stays the same but costs more.",
+        "citations": [
+          "RULE-AWARD-01",
+          "DOC-FIN-POL-12",
+          "RULE-NORM-02",
+          "RULE-NORM-01"
+        ],
+        "caveats": [
+          "This only re-prices the current split. It does not re-run the award, so a different split could be cheaper.",
+          "Total spend is above ₹3.0 crore, so the award memo is still needed.",
+          "No buyer overrides so far."
+        ]
+      },
+      "model": "sonnet",
+      "at": "2026-12-23T18:55:44.924Z"
+    },
+    {
+      "question": "Hooghly said “rest same as last year”. Where do they cost more than what we paid last quarter?",
+      "ok": true,
+      "sql": "SELECT s.product_name, s.sku_id AS sku_code, s.quarterly_qty, s.q4_baseline_inr AS paid_last_quarter_inr, ROUND(q.effective_landed_inr,2) AS hooghly_landed_inr, ROUND(q.effective_landed_inr - s.q4_baseline_inr,2) AS extra_per_box_inr, ROUND((q.effective_landed_inr - s.q4_baseline_inr)*s.quarterly_qty,2) AS extra_quarterly_inr, (SELECT ROUND(AVG(h.landed_inr),2) FROM historical_quotes h JOIN historical_events e ON e.event_id=h.event_id WHERE h.sku_id=q.sku_id AND h.vendor_id=q.vendor_id AND e.quarter LIKE '%Q4%') AS hooghly_own_last_quarter_inr, COUNT(*) OVER () AS lines_costing_more, ROUND(SUM((q.effective_landed_inr - s.q4_baseline_inr)*s.quarterly_qty) OVER (),2) AS total_extra_quarterly_inr\nFROM quote_lines q JOIN skus s ON s.sku_id=q.sku_id\nWHERE q.vendor_id='VND-HOOGHLY' AND q.raw_uom='same_as_q4' AND q.effective_landed_inr > s.q4_baseline_inr\nORDER BY extra_quarterly_inr DESC",
+      "approach": "Lists Hooghly's same_as_q4 lines whose landed cost exceeds last quarter's paid baseline, alongside Hooghly's own last-quarter price to show whether the gap is a real increase.",
+      "chart": {
+        "label_col": "product_name",
+        "value_cols": [
+          "paid_last_quarter_inr",
+          "hooghly_landed_inr"
+        ],
+        "title": "Hooghly 'same as last year' items: landed cost vs paid last quarter (INR per box)"
+      },
+      "columns": [
+        "product_name",
+        "sku_code",
+        "quarterly_qty",
+        "paid_last_quarter_inr",
+        "hooghly_landed_inr",
+        "extra_per_box_inr",
+        "extra_quarterly_inr",
+        "hooghly_own_last_quarter_inr",
+        "lines_costing_more",
+        "total_extra_quarterly_inr"
+      ],
+      "rows": [
+        [
+          "Choco Cake Slice 40g Die-Cut Display",
+          "CA-COR-022",
+          105000,
+          13.6,
+          14.09,
+          0.49,
+          51450,
+          14.09,
+          3,
+          130910
+        ],
+        [
+          "Fruit Cake Slice 40g Die-Cut Display",
+          "CA-COR-021",
+          95000,
+          13.4,
+          13.9,
+          0.5,
+          47500,
+          13.9,
+          3,
+          130910
+        ],
+        [
+          "Milk Cake Slice 40g Die-Cut Display",
+          "CA-COR-023",
+          68000,
+          13.5,
+          13.97,
+          0.47,
+          31960,
+          13.97,
+          3,
+          130910
+        ]
+      ],
+      "exec_ms": 1.71,
+      "repaired": false,
+      "synthesis": {
+        "headline": "On the \"same as last year\" lines, Hooghly costs more on three Cake Slice display boxes, about ₹1.31 lakh more a quarter.",
+        "answer": "Three die-cut Cake Slice 40g display boxes (Choco, Fruit, Milk) cost 47 to 50 paise more per box than last quarter. Choco is the biggest gap at ₹51,450 a quarter. Together the extra is ₹1,30,910 a quarter. Hooghly's own price last quarter matches today's price.",
+        "key_figures": [
+          {
+            "label": "Total extra per quarter",
+            "value": "₹1.31 lakh",
+            "from_column": "total_extra_quarterly_inr"
+          },
+          {
+            "label": "Lines costing more",
+            "value": "3",
+            "from_column": "lines_costing_more"
+          },
+          {
+            "label": "Choco extra per box",
+            "value": "₹0.49",
+            "from_column": "extra_per_box_inr"
+          },
+          {
+            "label": "Choco extra per quarter",
+            "value": "₹51,450",
+            "from_column": "extra_quarterly_inr"
+          }
+        ],
+        "why": "\"Same as last year\" is not the same as flat price. Hooghly's price is higher than what we paid last quarter on these three boxes, so the price comparison needs a check before any award. These lines were set from Hooghly's own earlier quote, so a buyer must approve them first.",
+        "citations": [
+          "RULE-NORM-04",
+          "RULE-TRUST-01",
+          "DOC-PO-Q4FY26"
+        ],
+        "caveats": [
+          "No buyer overrides have been made yet, so these lines still need approval.",
+          "The rows do not show why Hooghly's own last-quarter price is higher than what we paid.",
+          "The rows do not show whether Hooghly can make die-cut display trays in-house."
+        ]
+      },
+      "model": "sonnet",
+      "at": "2026-12-23T18:55:43.505Z"
+    },
+    {
+      "question": "Which vendors stayed silent last quarter, and how do their prices compare now?",
+      "ok": true,
+      "sql": "SELECT v.vendor_name, v.short_name, v.q4_participation, vt.all_30_items_total_inr AS all_30_items_total_inr, vt.first_look_total_inr, vt.items_quoted, vt.skipped_items, vt.weaker_board_items, vt.price_rank, ROUND(SUM(q.effective_landed_inr*s.quarterly_qty),2) AS quoted_lines_landed_inr, ROUND(SUM(q.peer_median_inr*s.quarterly_qty),2) AS peer_median_same_lines_inr, ROUND(100.0*(SUM(q.effective_landed_inr*s.quarterly_qty)-SUM(q.peer_median_inr*s.quarterly_qty))/SUM(q.peer_median_inr*s.quarterly_qty),2) AS pct_vs_peer_median, COUNT(*) OVER () AS silent_vendor_count FROM vendors v JOIN vendor_totals vt ON vt.vendor_id=v.vendor_id LEFT JOIN quote_lines q ON q.vendor_id=v.vendor_id AND q.is_quoted=1 AND q.status NOT IN ('SPEC_DEVIATION','DISQUALIFIED','MISSING_LINE') AND q.peer_median_inr IS NOT NULL LEFT JOIN skus s ON s.sku_id=q.sku_id WHERE v.q4_participation='NO_RESPONSE' GROUP BY v.vendor_id ORDER BY vt.price_rank",
+      "approach": "Finds vendors with NO_RESPONSE in Q4 and shows their current all-30 totals, rank, and landed cost versus peer median on their valid lines.",
+      "chart": {
+        "label_col": "vendor_name",
+        "value_cols": [
+          "all_30_items_total_inr"
+        ],
+        "title": "Silent Q4 vendors: current total for all 30 items"
+      },
+      "columns": [
+        "vendor_name",
+        "short_name",
+        "q4_participation",
+        "all_30_items_total_inr",
+        "first_look_total_inr",
+        "items_quoted",
+        "skipped_items",
+        "weaker_board_items",
+        "price_rank",
+        "quoted_lines_landed_inr",
+        "peer_median_same_lines_inr",
+        "pct_vs_peer_median",
+        "silent_vendor_count"
+      ],
+      "rows": [
+        [
+          "Eastern Packwell Industries",
+          "Eastern",
+          "NO_RESPONSE",
+          41012540,
+          39604240,
+          30,
+          0,
+          5,
+          1,
+          31591890,
+          33038710,
+          -4.38,
+          2
+        ],
+        [
+          "Surya Kraft & Cartons",
+          "Surya",
+          "NO_RESPONSE",
+          42400230,
+          38650320,
+          27,
+          3,
+          0,
+          3,
+          38650320,
+          38063020,
+          1.54,
+          2
+        ]
+      ],
+      "exec_ms": 0.88,
+      "repaired": false,
+      "synthesis": {
+        "headline": "Two vendors, Eastern and Surya, stayed silent last quarter; Eastern is cheaper than peers, Surya slightly dearer.",
+        "answer": "Eastern quoted all 30 items at ₹4.10 crore, ranked first on price. On the lines it quoted, it is 4.38% below the middle of other vendors' prices. Surya quoted 27 items, skipped 3, and is 1.54% above that middle price.",
+        "key_figures": [
+          {
+            "label": "Eastern, all 30 items",
+            "value": "₹4.10 crore",
+            "from_column": "all_30_items_total_inr"
+          },
+          {
+            "label": "Eastern vs peer middle",
+            "value": "-4.38%",
+            "from_column": "pct_vs_peer_median"
+          },
+          {
+            "label": "Surya, all 30 items",
+            "value": "₹4.24 crore",
+            "from_column": "all_30_items_total_inr"
+          },
+          {
+            "label": "Surya vs peer middle",
+            "value": "+1.54%",
+            "from_column": "pct_vs_peer_median"
+          }
+        ],
+        "why": "Eastern looks like the strongest price, but 5 of its items use a weaker board than we require, so those lines can't be awarded as quoted. Surya has no weaker-board items, but it left 3 items unquoted, so we would need another vendor for those.",
+        "citations": [
+          "RULE-SPEC-01",
+          "RULE-TRUST-01",
+          "RULE-AWARD-01",
+          "DOC-QA-LOG-26",
+          "DOC-VND-DIR"
+        ],
+        "caveats": [
+          "Eastern's price comparison leaves out its weaker-board lines, so it covers only the lines it quoted properly.",
+          "Surya's all-30-items total is ₹4.24 crore, but it quoted only 27 items.",
+          "No buyer overrides have been made so far."
+        ]
+      },
+      "model": "sonnet",
+      "at": "2026-12-23T18:55:42.377Z"
+    }
+  ]
+}

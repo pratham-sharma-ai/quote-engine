@@ -1,0 +1,29 @@
+CALL TRANSCRIPT (auto-transcribed, lightly cleaned)
+Call: Company A category buyer  <->  Hooghly Packaging Co., Bandel
+Date: 22-Dec-2026, 11:05 AM IST · Duration 4m 12s · Ref RFX-CA-2027-Q1-COR
+
+[00:04] Buyer: Good morning Mukherjee-da, calling about the Q1 corrugated RFQ. We sent it on email last week.
+[00:11] Mr. Mukherjee (GM Sales, Hooghly): Yes yes, got it, but you know email I don't check much. Tell me directly.
+[00:20] Buyer: Thirty items, East Hub, both plants. Rusk cartons now need BF-22 after the monsoon breakage.
+[00:31] Mr. Mukherjee: BF-22 for rusk no problem, we will do virgin liner. Board has gone up though.
+[01:12] Mr. Mukherjee: See, I'll keep it simple. Rs 42 per kg for the 5-ply, Rs 38 per kg for the 3-ply. Same box weights as your engineering sheet.
+[01:29] Buyer: Delivered?
+[01:33] Mr. Mukherjee: Freight extra beyond 40 km from our Bandel godown. Your plants are more than that, so freight will come.
+[01:41] Buyer: How much freight per box?
+[01:45] Mr. Mukherjee: Depends on truck loading, I will confirm. Same as what others charge.
+[02:41] Buyer: And the die-cut display trays, the cake slice ones?
+[02:46] Mr. Mukherjee: Display trays rest same as last year. No change.
+[03:05] Buyer: Export cartons and the cookie, wafer, bhujia ones?
+[03:10] Mr. Mukherjee: Those I'll send on WhatsApp, our export desk prices in dollars.
+[03:58] Mr. Mukherjee: Payment 45 days as usual. Okay? Send PO soon, festive season is coming.
+[04:12] — call ends —
+
+----------------------------------------------------------------------
+WhatsApp Chat with Hooghly Packaging (export)
+[22/12/26, 4:08 PM] Hooghly Packaging: Namaskar. Export desk rates as discussed:
+[22/12/26, 4:12 PM] Hooghly Packaging: CA-COR-026 Butter Cookies 200g - USD 312 per 1000 boxes
+[22/12/26, 4:13 PM] Hooghly Packaging: CA-COR-027 Choco Wafers 120g - USD 298 per 1000 boxes
+[22/12/26, 4:14 PM] Hooghly Packaging: CA-COR-028 Savoury Bhujia 200g - USD 326 per 1000 boxes
+[22/12/26, 4:15 PM] Hooghly Packaging: CA-COR-029 Export High-ECT 7-Ply Container Carton - USD 605 per 1000 boxes
+[22/12/26, 4:15 PM] Hooghly Packaging: Freight extra as per call. Rates valid Q1.
+[22/12/26, 4:16 PM] Company A Buyer: Thanks, noted 👍

@@ -6,22 +6,47 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "postinstall": "node scripts/copy-wasm.mjs",
+    "typecheck": "tsc --noEmit",
+    "smoke": "tsx scripts/smoke-claude.ts",
+    "verify": "tsx scripts/verify-engine.ts",
+    "generate-artifacts": "tsx scripts/generate-vendor-artifacts.ts",
+    "capture-snapshot": "tsx scripts/capture-snapshot.ts",
+    "mcp": "tsx --tsconfig tsconfig.json mcp/server.ts",
+    "smoke-mcp": "tsx scripts/smoke-mcp.ts",
+    "generate-quality-docs": "tsx scripts/generate-quality-docs.ts"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "highs": "^1.16.1",
+    "lucide-react": "^1.96.0",
+    "mammoth": "^1.13.1",
+    "next": "15.5.31",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.5.31"
+    "recharts": "^3.11.3",
+    "sql.js": "^1.17.0",
+    "unpdf": "^3.1.0",
+    "xlsx": "^0.18.5",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
+    "@types/pdfkit": "^0.17.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
+    "@types/sql.js": "^1.16.1",
+    "docx": "^9.19.0",
     "eslint": "^9",
     "eslint-config-next": "15.5.31",
-    "@eslint/eslintrc": "^3"
+    "pdfkit": "^0.21.0",
+    "puppeteer-core": "^26.3.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.16",
+    "typescript": "^5"
   }
 }

@@ -1,26 +1,24 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* One ink colour for actions and links, one accent (brand), and status colours only where they mean something. */
+@theme {
+  --color-indigo-50: #f6f6f5;
+  --color-indigo-100: #ececea;
+  --color-indigo-200: #d9d9d6;
+  --color-indigo-300: #a3a3a0;
+  --color-indigo-500: #44444a;
+  --color-indigo-600: #1b1b1f;
+  --color-indigo-700: #1b1b1f;
+  --color-indigo-800: #1b1b1f;
+  --color-indigo-900: #1b1b1f;
+  --color-brand: #f05033;
 }
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+html { color-scheme: light; }
+body { background: #ffffff; color: #1b1b1f; font-family: var(--font-geist-sans), system-ui, sans-serif; }
+button:not(:disabled) { cursor: pointer; }
+.tabular { font-variant-numeric: tabular-nums; }
