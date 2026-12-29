@@ -48,7 +48,7 @@ async function db(state: Persisted): Promise<Database> {
   return buildDatabase(SQL, { lines: d.lines, approvals: state.approvals, audit: state.audit, terms: d.terms, quality: d.quality, qualityDecisions: state.qualityDecisions });
 }
 
-const server = new McpServer({ name: "aerchain-rfx", version: "0.1.0" }, {
+const server = new McpServer({ name: "quote-engine", version: "0.1.0" }, {
   instructions:
     `Live sourcing event ${EVENT_ID} (${EVENT_NAME}) for Company A — illustrative, all data synthetic. ` +
     "Every price is normalized by a deterministic engine to landed ₹/box; a trust gate flags anything doubtful for a buyer. " +

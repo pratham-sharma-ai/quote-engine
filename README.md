@@ -4,10 +4,36 @@ A buyer adds an RFx and the vendors' replies in any format. The app reads them, 
 
 **AI reads and explains. Code checks and decides.** The same data and the same answers always give the same award.
 
-- **Live copy:** https://quote-engine-demo-phi.vercel.app (a finished run; you can change answers and limits and calculate again)
-- **Video:** https://www.loom.com/share/5b94cd0dcbe2496f83a7ca77dd0a2265
+| | |
+| --- | --- |
+| **Try it** | https://quote-engine-demo-phi.vercel.app (a finished run; you can change answers and limits and calculate again) |
+| **Watch it** | [5-minute Loom walkthrough](https://www.loom.com/share/5b94cd0dcbe2496f83a7ca77dd0a2265) |
+| **Read it** | [What I built](documents/what-i-built.pdf) (7 pages) and [what I decided and left out](documents/one-page-note.pdf) (1 page) |
 
-All companies, files and prices are made up.
+[![The award screen: lowest total cost, split across three vendors](documents/images/award.jpg)](https://www.loom.com/share/5b94cd0dcbe2496f83a7ca77dd0a2265)
+
+I built this in 48 hours as a product take-home exercise on procurement. All companies, files and prices are made up.
+
+## The problem
+
+Vendors reply on WhatsApp, in Excel, in a PDF or with a photo of a rate card, and the buyer retypes everything into one spreadsheet. One wrong cell can change who wins. Every extra vendor means more retyping, so buyers ask fewer vendors than they could.
+
+Reading the files is the easier half. The harder half is a buyer trusting the numbers enough to sign, so I built for that.
+
+| A reply as it arrives | What the buyer is asked |
+| --- | --- |
+| ![A photo of a rate list with smudged prices](documents/images/messy-quote.jpg) | ![One question at a time, with the vendor's own words](documents/images/question.jpg) |
+
+## Test results
+
+| Test | Result |
+| --- | --- |
+| Blind test, single-item prices | 51 of 51 right |
+| Blind test, rule results | 80 of 89 matched the answer key |
+| My own 30-item set, prices | 148 of 150 right; the other two were flagged, not hidden |
+| Award optimiser against trying every split | Same answer in 150 of 150 small cases |
+
+Another AI wrote the blind test and its answer key. These are first-run scores. The run showed two real faults, both since fixed, and I have not repeated it on new files.
 
 ## How it works
 
